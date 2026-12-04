@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-04T07:37:46.809191-06:00",
+  "updated": "2026-12-04T15:39:47.898524-06:00",
   "timezone": "America/Chicago",
   "site": "electricbikeacademy.com",
   "purchaseEvent": "EBA_purchase",
   "lastPurchase": "2026-12-01",
   "adsPaused": false,
   "allTime": {
-    "sessions": 14103,
-    "users": 12122,
-    "views": 26895,
+    "sessions": 14114,
+    "users": 12141,
+    "views": 26910,
     "purchases": 243,
     "first_day": "2025-06-20"
   },
@@ -65,59 +65,51 @@
     "1": {
       "label": "24h",
       "hourly": true,
-      "todayProcessing": true,
-      "start": "2026-12-03",
-      "end": "2026-12-03",
+      "todayProcessing": false,
+      "start": "2026-12-04",
+      "end": "2026-12-04",
       "beacon": {
-        "visitors": 25,
-        "pageviews": 45,
+        "visitors": 27,
+        "pageviews": 47,
         "topPages": [
           {
             "host": "electricbikeacademy.com",
-            "path": "/schools.php",
-            "label": "electricbikeacademy.com/schools.php",
-            "url": "https://electricbikeacademy.com/schools.php",
-            "views": 8,
-            "visitors": 1
-          },
-          {
-            "host": "electricbikeacademy.com",
-            "path": "/best-ebike-for-kids",
-            "label": "electricbikeacademy.com/best-ebike-for-kids",
-            "url": "https://electricbikeacademy.com/best-ebike-for-kids",
-            "views": 7,
-            "visitors": 6
+            "path": "/",
+            "label": "electricbikeacademy.com/",
+            "url": "https://electricbikeacademy.com/",
+            "views": 13,
+            "visitors": 10
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/california-e-bike-laws",
             "label": "electricbikeacademy.com/california-e-bike-laws",
             "url": "https://electricbikeacademy.com/california-e-bike-laws",
+            "views": 7,
+            "visitors": 6
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/schools.php",
+            "label": "electricbikeacademy.com/schools.php",
+            "url": "https://electricbikeacademy.com/schools.php",
             "views": 6,
-            "visitors": 5
+            "visitors": 0
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/contact.php",
             "label": "electricbikeacademy.com/contact.php",
             "url": "https://electricbikeacademy.com/contact.php",
-            "views": 6,
+            "views": 5,
             "visitors": 1
-          },
-          {
-            "host": "electricbikeacademy.com",
-            "path": "/",
-            "label": "electricbikeacademy.com/",
-            "url": "https://electricbikeacademy.com/",
-            "views": 4,
-            "visitors": 3
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/courses.php",
             "label": "electricbikeacademy.com/courses.php",
             "url": "https://electricbikeacademy.com/courses.php",
-            "views": 4,
+            "views": 3,
             "visitors": 1
           },
           {
@@ -143,6 +135,14 @@
             "url": "https://electricbikeacademy.com/ebike-vs-escooter-for-teens",
             "views": 2,
             "visitors": 2
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/best-ebike-for-kids",
+            "label": "electricbikeacademy.com/best-ebike-for-kids",
+            "url": "https://electricbikeacademy.com/best-ebike-for-kids",
+            "views": 2,
+            "visitors": 1
           },
           {
             "host": "electricbikeacademy.com",
@@ -175,56 +175,24 @@
             "url": "https://electricbikeacademy.com/resources",
             "views": 1,
             "visitors": 0
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/login.php",
+            "label": "electricbikeacademy.com/login.php",
+            "url": "https://electricbikeacademy.com/login.php",
+            "views": 1,
+            "visitors": 0
           }
         ],
         "sources": [
           {
             "source": "Direct / other",
-            "visitors": 25,
-            "views": 45
+            "visitors": 27,
+            "views": 47
           }
         ],
         "byHour": [
-          {
-            "hour": "2026120308",
-            "sessions": 1,
-            "views": 1
-          },
-          {
-            "hour": "2026120309",
-            "sessions": 2,
-            "views": 2
-          },
-          {
-            "hour": "2026120310",
-            "sessions": 8,
-            "views": 12
-          },
-          {
-            "hour": "2026120311",
-            "sessions": 0,
-            "views": 0
-          },
-          {
-            "hour": "2026120312",
-            "sessions": 1,
-            "views": 1
-          },
-          {
-            "hour": "2026120313",
-            "sessions": 0,
-            "views": 0
-          },
-          {
-            "hour": "2026120314",
-            "sessions": 0,
-            "views": 0
-          },
-          {
-            "hour": "2026120315",
-            "sessions": 0,
-            "views": 0
-          },
           {
             "hour": "2026120316",
             "sessions": 1,
@@ -304,14 +272,54 @@
             "hour": "2026120407",
             "sessions": 0,
             "views": 0
+          },
+          {
+            "hour": "2026120408",
+            "sessions": 1,
+            "views": 1
+          },
+          {
+            "hour": "2026120409",
+            "sessions": 1,
+            "views": 1
+          },
+          {
+            "hour": "2026120410",
+            "sessions": 4,
+            "views": 7
+          },
+          {
+            "hour": "2026120411",
+            "sessions": 1,
+            "views": 1
+          },
+          {
+            "hour": "2026120412",
+            "sessions": 1,
+            "views": 1
+          },
+          {
+            "hour": "2026120413",
+            "sessions": 2,
+            "views": 2
+          },
+          {
+            "hour": "2026120414",
+            "sessions": 4,
+            "views": 5
+          },
+          {
+            "hour": "2026120415",
+            "sessions": 0,
+            "views": 0
           }
         ],
         "byDay": [],
-        "humans": 25
+        "humans": 27
       },
       "google": {
-        "visitors": 18,
-        "pageviews": 36,
+        "visitors": 22,
+        "pageviews": 41,
         "purchases": 0,
         "adSpend": 0,
         "adClicks": 0,
@@ -456,54 +464,6 @@
         },
         "byHour": [
           {
-            "hour": "2026120308",
-            "sessions": 1,
-            "views": 1,
-            "purchases": 0
-          },
-          {
-            "hour": "2026120309",
-            "sessions": 0,
-            "views": 0,
-            "purchases": 0
-          },
-          {
-            "hour": "2026120310",
-            "sessions": 4,
-            "views": 8,
-            "purchases": 0
-          },
-          {
-            "hour": "2026120311",
-            "sessions": 1,
-            "views": 0,
-            "purchases": 0
-          },
-          {
-            "hour": "2026120312",
-            "sessions": 1,
-            "views": 1,
-            "purchases": 0
-          },
-          {
-            "hour": "2026120313",
-            "sessions": 0,
-            "views": 0,
-            "purchases": 0
-          },
-          {
-            "hour": "2026120314",
-            "sessions": 0,
-            "views": 0,
-            "purchases": 0
-          },
-          {
-            "hour": "2026120315",
-            "sessions": 0,
-            "views": 0,
-            "purchases": 0
-          },
-          {
             "hour": "2026120316",
             "sessions": 2,
             "views": 4,
@@ -598,6 +558,54 @@
             "sessions": 0,
             "views": 0,
             "purchases": 0
+          },
+          {
+            "hour": "2026120408",
+            "sessions": 1,
+            "views": 1,
+            "purchases": 0
+          },
+          {
+            "hour": "2026120409",
+            "sessions": 1,
+            "views": 1,
+            "purchases": 0
+          },
+          {
+            "hour": "2026120410",
+            "sessions": 9,
+            "views": 13,
+            "purchases": 0
+          },
+          {
+            "hour": "2026120411",
+            "sessions": 0,
+            "views": 0,
+            "purchases": 0
+          },
+          {
+            "hour": "2026120412",
+            "sessions": 0,
+            "views": 0,
+            "purchases": 0
+          },
+          {
+            "hour": "2026120413",
+            "sessions": 0,
+            "views": 0,
+            "purchases": 0
+          },
+          {
+            "hour": "2026120414",
+            "sessions": 0,
+            "views": 0,
+            "purchases": 0
+          },
+          {
+            "hour": "2026120415",
+            "sessions": 0,
+            "views": 0,
+            "purchases": 0
           }
         ],
         "byDay": [],
@@ -606,9 +614,19 @@
       },
       "llmSources": [
         {
+          "source": "PerplexityBot",
+          "visitors": 11,
+          "views": 11
+        },
+        {
+          "source": "DuckAssist",
+          "visitors": 8,
+          "views": 8
+        },
+        {
           "source": "OpenAI search",
-          "visitors": 12,
-          "views": 12
+          "visitors": 8,
+          "views": 8
         },
         {
           "source": "Applebot",
@@ -616,76 +634,57 @@
           "views": 7
         },
         {
-          "source": "DuckAssist",
-          "visitors": 7,
-          "views": 7
-        },
-        {
           "source": "Amazonbot",
-          "visitors": 4,
-          "views": 4
-        },
-        {
-          "source": "PerplexityBot",
-          "visitors": 4,
-          "views": 4
+          "visitors": 3,
+          "views": 3
         },
         {
           "source": "GPTBot",
-          "visitors": 2,
-          "views": 2
-        },
-        {
-          "source": "Bytespider",
           "visitors": 1,
           "views": 1
         }
       ],
       "ai": {
-        "in_window": 37,
-        "total": 2612,
+        "in_window": 38,
+        "total": 2627,
         "first_day": "2026-09-05",
         "byAgent": [
           {
+            "agent": "PerplexityBot",
+            "hits": 11
+          },
+          {
+            "agent": "DuckAssist",
+            "hits": 8
+          },
+          {
             "agent": "OpenAI search",
-            "hits": 12
+            "hits": 8
           },
           {
             "agent": "Applebot",
             "hits": 7
           },
           {
-            "agent": "DuckAssist",
-            "hits": 7
-          },
-          {
             "agent": "Amazonbot",
-            "hits": 4
-          },
-          {
-            "agent": "PerplexityBot",
-            "hits": 4
+            "hits": 3
           },
           {
             "agent": "GPTBot",
-            "hits": 2
-          },
-          {
-            "agent": "Bytespider",
             "hits": 1
           }
         ],
         "bySection": [
           {
             "section": "Sitemap + robots",
-            "hits": 18
+            "hits": 17
           },
           {
             "section": "Other",
-            "hits": 13
+            "hits": 14
           },
           {
-            "section": "About",
+            "section": "Homepage",
             "hits": 2
           },
           {
@@ -693,8 +692,8 @@
             "hits": 2
           },
           {
-            "section": "Homepage",
-            "hits": 1
+            "section": "FAQ",
+            "hits": 2
           },
           {
             "section": "Contact",
@@ -702,38 +701,6 @@
           }
         ],
         "byHour": [
-          {
-            "hour": "2026120308",
-            "hits": 6
-          },
-          {
-            "hour": "2026120309",
-            "hits": 0
-          },
-          {
-            "hour": "2026120310",
-            "hits": 1
-          },
-          {
-            "hour": "2026120311",
-            "hits": 0
-          },
-          {
-            "hour": "2026120312",
-            "hits": 3
-          },
-          {
-            "hour": "2026120313",
-            "hits": 0
-          },
-          {
-            "hour": "2026120314",
-            "hits": 0
-          },
-          {
-            "hour": "2026120315",
-            "hits": 4
-          },
           {
             "hour": "2026120316",
             "hits": 2
@@ -797,6 +764,38 @@
           {
             "hour": "2026120407",
             "hits": 2
+          },
+          {
+            "hour": "2026120408",
+            "hits": 0
+          },
+          {
+            "hour": "2026120409",
+            "hits": 2
+          },
+          {
+            "hour": "2026120410",
+            "hits": 0
+          },
+          {
+            "hour": "2026120411",
+            "hits": 3
+          },
+          {
+            "hour": "2026120412",
+            "hits": 1
+          },
+          {
+            "hour": "2026120413",
+            "hits": 2
+          },
+          {
+            "hour": "2026120414",
+            "hits": 7
+          },
+          {
+            "hour": "2026120415",
+            "hits": 0
           }
         ],
         "byDay": []
@@ -809,31 +808,31 @@
       "start": "2026-11-27",
       "end": "2026-12-03",
       "beacon": {
-        "visitors": 183,
-        "pageviews": 234,
+        "visitors": 197,
+        "pageviews": 252,
         "topPages": [
           {
             "host": "electricbikeacademy.com",
             "path": "/",
             "label": "electricbikeacademy.com/",
             "url": "https://electricbikeacademy.com/",
-            "views": 57,
-            "visitors": 50
+            "views": 67,
+            "visitors": 58
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/california-e-bike-laws",
             "label": "electricbikeacademy.com/california-e-bike-laws",
             "url": "https://electricbikeacademy.com/california-e-bike-laws",
-            "views": 42,
-            "visitors": 41
+            "views": 46,
+            "visitors": 45
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/schools.php",
             "label": "electricbikeacademy.com/schools.php",
             "url": "https://electricbikeacademy.com/schools.php",
-            "views": 27,
+            "views": 28,
             "visitors": 10
           },
           {
@@ -873,8 +872,8 @@
             "path": "/contact.php",
             "label": "electricbikeacademy.com/contact.php",
             "url": "https://electricbikeacademy.com/contact.php",
-            "views": 10,
-            "visitors": 3
+            "views": 11,
+            "visitors": 4
           },
           {
             "host": "electricbikeacademy.com",
@@ -889,8 +888,8 @@
             "path": "/partners/deilyk",
             "label": "electricbikeacademy.com/partners/deilyk",
             "url": "https://electricbikeacademy.com/partners/deilyk",
-            "views": 8,
-            "visitors": 6
+            "views": 9,
+            "visitors": 7
           },
           {
             "host": "electricbikeacademy.com",
@@ -918,26 +917,26 @@
           },
           {
             "host": "electricbikeacademy.com",
+            "path": "/login.php",
+            "label": "electricbikeacademy.com/login.php",
+            "url": "https://electricbikeacademy.com/login.php",
+            "views": 2,
+            "visitors": 1
+          },
+          {
+            "host": "electricbikeacademy.com",
             "path": "/guides/ebike-safety-course.php",
             "label": "electricbikeacademy.com/guides/ebike-safety-course.php",
             "url": "https://electricbikeacademy.com/guides/ebike-safety-course.php",
             "views": 2,
             "visitors": 2
-          },
-          {
-            "host": "electricbikeacademy.com",
-            "path": "/resources",
-            "label": "electricbikeacademy.com/resources",
-            "url": "https://electricbikeacademy.com/resources",
-            "views": 2,
-            "visitors": 1
           }
         ],
         "sources": [
           {
             "source": "Direct / other",
-            "visitors": 183,
-            "views": 234
+            "visitors": 197,
+            "views": 252
           }
         ],
         "byHour": [],
@@ -979,11 +978,11 @@
           },
           {
             "day": "2026-12-04",
-            "sessions": 1,
-            "views": 3
+            "sessions": 15,
+            "views": 21
           }
         ],
-        "humans": 183
+        "humans": 197
       },
       "google": {
         "visitors": 149,
@@ -1409,34 +1408,34 @@
       },
       "llmSources": [
         {
-          "source": "OpenAI search",
-          "visitors": 55,
-          "views": 55
+          "source": "PerplexityBot",
+          "visitors": 59,
+          "views": 59
         },
         {
-          "source": "PerplexityBot",
-          "visitors": 52,
-          "views": 52
+          "source": "OpenAI search",
+          "visitors": 57,
+          "views": 57
         },
         {
           "source": "DuckAssist",
-          "visitors": 40,
-          "views": 40
+          "visitors": 42,
+          "views": 42
         },
         {
           "source": "Applebot",
-          "visitors": 19,
-          "views": 19
+          "visitors": 21,
+          "views": 21
         },
         {
           "source": "Amazonbot",
-          "visitors": 14,
-          "views": 14
+          "visitors": 15,
+          "views": 15
         },
         {
           "source": "GPTBot",
-          "visitors": 13,
-          "views": 13
+          "visitors": 14,
+          "views": 14
         },
         {
           "source": "Common Crawl",
@@ -1475,33 +1474,33 @@
         }
       ],
       "ai": {
-        "in_window": 233,
-        "total": 2612,
+        "in_window": 248,
+        "total": 2627,
         "first_day": "2026-09-05",
         "byAgent": [
           {
-            "agent": "OpenAI search",
-            "hits": 55
+            "agent": "PerplexityBot",
+            "hits": 59
           },
           {
-            "agent": "PerplexityBot",
-            "hits": 52
+            "agent": "OpenAI search",
+            "hits": 57
           },
           {
             "agent": "DuckAssist",
-            "hits": 40
+            "hits": 42
           },
           {
             "agent": "Applebot",
-            "hits": 19
+            "hits": 21
           },
           {
             "agent": "Amazonbot",
-            "hits": 14
+            "hits": 15
           },
           {
             "agent": "GPTBot",
-            "hits": 13
+            "hits": 14
           },
           {
             "agent": "Common Crawl",
@@ -1535,19 +1534,19 @@
         "bySection": [
           {
             "section": "Sitemap + robots",
-            "hits": 110
+            "hits": 115
           },
           {
             "section": "Other",
-            "hits": 92
+            "hits": 98
           },
           {
             "section": "Homepage",
-            "hits": 14
+            "hits": 15
           },
           {
             "section": "Courses",
-            "hits": 7
+            "hits": 8
           },
           {
             "section": "Contact",
@@ -1555,7 +1554,7 @@
           },
           {
             "section": "FAQ",
-            "hits": 2
+            "hits": 4
           },
           {
             "section": "About",
@@ -1598,7 +1597,7 @@
           },
           {
             "day": "2026-12-04",
-            "hits": 12
+            "hits": 27
           }
         ]
       }
@@ -1610,31 +1609,31 @@
       "start": "2026-11-04",
       "end": "2026-12-03",
       "beacon": {
-        "visitors": 560,
-        "pageviews": 842,
+        "visitors": 574,
+        "pageviews": 860,
         "topPages": [
           {
             "host": "electricbikeacademy.com",
             "path": "/",
             "label": "electricbikeacademy.com/",
             "url": "https://electricbikeacademy.com/",
-            "views": 292,
-            "visitors": 236
+            "views": 302,
+            "visitors": 244
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/california-e-bike-laws",
             "label": "electricbikeacademy.com/california-e-bike-laws",
             "url": "https://electricbikeacademy.com/california-e-bike-laws",
-            "views": 117,
-            "visitors": 95
+            "views": 121,
+            "visitors": 99
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/schools.php",
             "label": "electricbikeacademy.com/schools.php",
             "url": "https://electricbikeacademy.com/schools.php",
-            "views": 78,
+            "views": 79,
             "visitors": 32
           },
           {
@@ -1642,7 +1641,7 @@
             "path": "/login.php",
             "label": "electricbikeacademy.com/login.php",
             "url": "https://electricbikeacademy.com/login.php",
-            "views": 67,
+            "views": 68,
             "visitors": 24
           },
           {
@@ -1650,8 +1649,8 @@
             "path": "/contact.php",
             "label": "electricbikeacademy.com/contact.php",
             "url": "https://electricbikeacademy.com/contact.php",
-            "views": 42,
-            "visitors": 9
+            "views": 43,
+            "visitors": 10
           },
           {
             "host": "electricbikeacademy.com",
@@ -1698,8 +1697,8 @@
             "path": "/partners/deilyk",
             "label": "electricbikeacademy.com/partners/deilyk",
             "url": "https://electricbikeacademy.com/partners/deilyk",
-            "views": 18,
-            "visitors": 14
+            "views": 19,
+            "visitors": 15
           },
           {
             "host": "electricbikeacademy.com",
@@ -1737,8 +1736,8 @@
         "sources": [
           {
             "source": "Direct / other",
-            "visitors": 558,
-            "views": 839
+            "visitors": 572,
+            "views": 857
           },
           {
             "source": "ChatGPT",
@@ -1905,11 +1904,11 @@
           },
           {
             "day": "2026-12-04",
-            "sessions": 1,
-            "views": 3
+            "sessions": 15,
+            "views": 21
           }
         ],
-        "humans": 560
+        "humans": 574
       },
       "google": {
         "visitors": 485,
@@ -2568,33 +2567,33 @@
       "llmSources": [
         {
           "source": "PerplexityBot",
-          "visitors": 165,
-          "views": 165
+          "visitors": 172,
+          "views": 172
         },
         {
           "source": "OpenAI search",
-          "visitors": 158,
-          "views": 158
+          "visitors": 160,
+          "views": 160
         },
         {
           "source": "DuckAssist",
-          "visitors": 97,
-          "views": 97
+          "visitors": 99,
+          "views": 99
         },
         {
           "source": "Amazonbot",
-          "visitors": 80,
-          "views": 80
+          "visitors": 81,
+          "views": 81
         },
         {
           "source": "Applebot",
-          "visitors": 75,
-          "views": 75
+          "visitors": 77,
+          "views": 77
         },
         {
           "source": "GPTBot",
-          "visitors": 48,
-          "views": 48
+          "visitors": 49,
+          "views": 49
         },
         {
           "source": "ChatGPT (reading as a user)",
@@ -2663,33 +2662,33 @@
         }
       ],
       "ai": {
-        "in_window": 884,
-        "total": 2612,
+        "in_window": 899,
+        "total": 2627,
         "first_day": "2026-09-05",
         "byAgent": [
           {
             "agent": "PerplexityBot",
-            "hits": 165
+            "hits": 172
           },
           {
             "agent": "OpenAI search",
-            "hits": 158
+            "hits": 160
           },
           {
             "agent": "DuckAssist",
-            "hits": 97
+            "hits": 99
           },
           {
             "agent": "Amazonbot",
-            "hits": 80
+            "hits": 81
           },
           {
             "agent": "Applebot",
-            "hits": 75
+            "hits": 77
           },
           {
             "agent": "GPTBot",
-            "hits": 48
+            "hits": 49
           },
           {
             "agent": "ChatGPT (reading as a user)",
@@ -2747,31 +2746,31 @@
         "bySection": [
           {
             "section": "Sitemap + robots",
-            "hits": 381
+            "hits": 386
           },
           {
             "section": "Other",
-            "hits": 373
+            "hits": 379
           },
           {
             "section": "Homepage",
-            "hits": 69
+            "hits": 70
           },
           {
             "section": "Courses",
-            "hits": 23
+            "hits": 24
           },
           {
             "section": "Contact",
             "hits": 13
           },
           {
-            "section": "About",
-            "hits": 10
+            "section": "FAQ",
+            "hits": 11
           },
           {
-            "section": "FAQ",
-            "hits": 9
+            "section": "About",
+            "hits": 10
           },
           {
             "section": "Login",
@@ -2902,7 +2901,7 @@
           },
           {
             "day": "2026-12-04",
-            "hits": 12
+            "hits": 27
           }
         ]
       }
@@ -2914,23 +2913,23 @@
       "start": "2026-09-05",
       "end": "2026-12-03",
       "beacon": {
-        "visitors": 1501,
-        "pageviews": 2438,
+        "visitors": 1515,
+        "pageviews": 2456,
         "topPages": [
           {
             "host": "electricbikeacademy.com",
             "path": "/",
             "label": "electricbikeacademy.com/",
             "url": "https://electricbikeacademy.com/",
-            "views": 966,
-            "visitors": 752
+            "views": 976,
+            "visitors": 760
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/login.php",
             "label": "electricbikeacademy.com/login.php",
             "url": "https://electricbikeacademy.com/login.php",
-            "views": 339,
+            "views": 340,
             "visitors": 135
           },
           {
@@ -2938,15 +2937,15 @@
             "path": "/california-e-bike-laws",
             "label": "electricbikeacademy.com/california-e-bike-laws",
             "url": "https://electricbikeacademy.com/california-e-bike-laws",
-            "views": 276,
-            "visitors": 195
+            "views": 280,
+            "visitors": 199
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/schools.php",
             "label": "electricbikeacademy.com/schools.php",
             "url": "https://electricbikeacademy.com/schools.php",
-            "views": 214,
+            "views": 215,
             "visitors": 79
           },
           {
@@ -2962,8 +2961,8 @@
             "path": "/contact.php",
             "label": "electricbikeacademy.com/contact.php",
             "url": "https://electricbikeacademy.com/contact.php",
-            "views": 99,
-            "visitors": 32
+            "views": 100,
+            "visitors": 33
           },
           {
             "host": "electricbikeacademy.com",
@@ -3023,17 +3022,17 @@
           },
           {
             "host": "electricbikeacademy.com",
-            "path": "/guides",
-            "label": "electricbikeacademy.com/guides",
-            "url": "https://electricbikeacademy.com/guides",
-            "views": 18,
-            "visitors": 14
-          },
-          {
-            "host": "electricbikeacademy.com",
             "path": "/partners/deilyk",
             "label": "electricbikeacademy.com/partners/deilyk",
             "url": "https://electricbikeacademy.com/partners/deilyk",
+            "views": 19,
+            "visitors": 15
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/guides",
+            "label": "electricbikeacademy.com/guides",
+            "url": "https://electricbikeacademy.com/guides",
             "views": 18,
             "visitors": 14
           }
@@ -3041,8 +3040,8 @@
         "sources": [
           {
             "source": "Direct / other",
-            "visitors": 1485,
-            "views": 2420
+            "visitors": 1499,
+            "views": 2438
           },
           {
             "source": "ChatGPT",
@@ -3519,11 +3518,11 @@
           },
           {
             "day": "2026-12-04",
-            "sessions": 1,
-            "views": 3
+            "sessions": 15,
+            "views": 21
           }
         ],
-        "humans": 1501
+        "humans": 1515
       },
       "google": {
         "visitors": 1427,
@@ -4732,28 +4731,28 @@
         },
         {
           "source": "OpenAI search",
-          "visitors": 353,
-          "views": 353
+          "visitors": 355,
+          "views": 355
         },
         {
           "source": "PerplexityBot",
-          "visitors": 261,
-          "views": 261
+          "visitors": 268,
+          "views": 268
         },
         {
           "source": "DuckAssist",
-          "visitors": 182,
-          "views": 182
+          "visitors": 184,
+          "views": 184
         },
         {
           "source": "Applebot",
-          "visitors": 173,
-          "views": 173
+          "visitors": 175,
+          "views": 175
         },
         {
           "source": "Amazonbot",
-          "visitors": 172,
-          "views": 172
+          "visitors": 173,
+          "views": 173
         },
         {
           "source": "ClaudeBot",
@@ -4767,8 +4766,8 @@
         },
         {
           "source": "GPTBot",
-          "visitors": 128,
-          "views": 128
+          "visitors": 129,
+          "views": 129
         },
         {
           "source": "Meta AI",
@@ -4827,8 +4826,8 @@
         }
       ],
       "ai": {
-        "in_window": 2612,
-        "total": 2612,
+        "in_window": 2627,
+        "total": 2627,
         "first_day": "2026-09-05",
         "byAgent": [
           {
@@ -4837,23 +4836,23 @@
           },
           {
             "agent": "OpenAI search",
-            "hits": 353
+            "hits": 355
           },
           {
             "agent": "PerplexityBot",
-            "hits": 261
+            "hits": 268
           },
           {
             "agent": "DuckAssist",
-            "hits": 182
+            "hits": 184
           },
           {
             "agent": "Applebot",
-            "hits": 173
+            "hits": 175
           },
           {
             "agent": "Amazonbot",
-            "hits": 172
+            "hits": 173
           },
           {
             "agent": "ClaudeBot",
@@ -4865,7 +4864,7 @@
           },
           {
             "agent": "GPTBot",
-            "hits": 128
+            "hits": 129
           },
           {
             "agent": "Meta AI",
@@ -4915,23 +4914,23 @@
         "bySection": [
           {
             "section": "Other",
-            "hits": 1086
+            "hits": 1092
           },
           {
             "section": "Sitemap + robots",
-            "hits": 986
+            "hits": 991
           },
           {
             "section": "Homepage",
-            "hits": 280
+            "hits": 281
           },
           {
             "section": "Courses",
-            "hits": 105
+            "hits": 106
           },
           {
             "section": "FAQ",
-            "hits": 62
+            "hits": 64
           },
           {
             "section": "About",
@@ -5310,7 +5309,7 @@
           },
           {
             "day": "2026-12-04",
-            "hits": 12
+            "hits": 27
           }
         ]
       }
