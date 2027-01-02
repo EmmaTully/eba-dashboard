@@ -1,34 +1,23 @@
 {
-  "updated": "2027-01-01T19:03:41.508846-06:00",
+  "updated": "2027-01-02T01:44:02.526571-06:00",
   "timezone": "America/Chicago",
   "site": "electricbikeacademy.com",
   "purchaseEvent": "EBA_purchase",
   "lastPurchase": "2026-12-29",
   "adsPaused": false,
   "allTime": {
-    "sessions": 14722,
-    "users": 12679,
-    "views": 27894,
+    "sessions": 14724,
+    "users": 12682,
+    "views": 27900,
     "purchases": 257,
     "first_day": "2025-06-20"
   },
   "live": {
-    "activeUsers": 2,
-    "pages": [
-      {
-        "page": "E-Bike Laws by State: 2026\u20132027 Parent FAQ | Electric Bike Academy",
-        "users": 1,
-        "events": 3
-      },
-      {
-        "page": "Online E-Bike Safety Course & Certificate | Electric Bike Academy",
-        "users": 1,
-        "events": 4
-      }
-    ]
+    "activeUsers": 0,
+    "pages": []
   },
-  "firstParty": false,
-  "beaconSince": null,
+  "firstParty": true,
+  "beaconSince": "2026-09-05",
   "september": {
     "purchases": 0,
     "goal": 30,
@@ -76,45 +65,94 @@
     "1": {
       "label": "24h",
       "hourly": true,
-      "todayProcessing": false,
+      "todayProcessing": true,
       "start": "2027-01-01",
       "end": "2027-01-01",
       "beacon": {
-        "visitors": 0,
-        "pageviews": 0,
-        "topPages": [],
-        "sources": [],
+        "visitors": 9,
+        "pageviews": 15,
+        "topPages": [
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/",
+            "label": "electricbikeacademy.com/",
+            "url": "https://electricbikeacademy.com/",
+            "views": 4,
+            "visitors": 4
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/resources/e-bike-laws-by-state-2026-2027",
+            "label": "electricbikeacademy.com/resources/e-bike-laws-by-state-2026-2027",
+            "url": "https://electricbikeacademy.com/resources/e-bike-laws-by-state-2026-2027",
+            "views": 2,
+            "visitors": 2
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/california-e-bike-laws",
+            "label": "electricbikeacademy.com/california-e-bike-laws",
+            "url": "https://electricbikeacademy.com/california-e-bike-laws",
+            "views": 2,
+            "visitors": 1
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/courses.php",
+            "label": "electricbikeacademy.com/courses.php",
+            "url": "https://electricbikeacademy.com/courses.php",
+            "views": 2,
+            "visitors": 0
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/schools.php",
+            "label": "electricbikeacademy.com/schools.php",
+            "url": "https://electricbikeacademy.com/schools.php",
+            "views": 1,
+            "visitors": 0
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/electric-scooter-safety-checklist",
+            "label": "electricbikeacademy.com/electric-scooter-safety-checklist",
+            "url": "https://electricbikeacademy.com/electric-scooter-safety-checklist",
+            "views": 1,
+            "visitors": 1
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/ebike-vs-escooter-for-teens",
+            "label": "electricbikeacademy.com/ebike-vs-escooter-for-teens",
+            "url": "https://electricbikeacademy.com/ebike-vs-escooter-for-teens",
+            "views": 1,
+            "visitors": 0
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/login.php",
+            "label": "electricbikeacademy.com/login.php",
+            "url": "https://electricbikeacademy.com/login.php",
+            "views": 1,
+            "visitors": 0
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/electric-scooter-laws-california",
+            "label": "electricbikeacademy.com/electric-scooter-laws-california",
+            "url": "https://electricbikeacademy.com/electric-scooter-laws-california",
+            "views": 1,
+            "visitors": 1
+          }
+        ],
+        "sources": [
+          {
+            "source": "Direct / other",
+            "visitors": 9,
+            "views": 15
+          }
+        ],
         "byHour": [
-          {
-            "hour": "2026123120",
-            "sessions": 0,
-            "views": 0
-          },
-          {
-            "hour": "2026123121",
-            "sessions": 0,
-            "views": 0
-          },
-          {
-            "hour": "2026123122",
-            "sessions": 0,
-            "views": 0
-          },
-          {
-            "hour": "2026123123",
-            "sessions": 0,
-            "views": 0
-          },
-          {
-            "hour": "2027010100",
-            "sessions": 0,
-            "views": 0
-          },
-          {
-            "hour": "2027010101",
-            "sessions": 0,
-            "views": 0
-          },
           {
             "hour": "2027010102",
             "sessions": 0,
@@ -137,8 +175,8 @@
           },
           {
             "hour": "2027010106",
-            "sessions": 0,
-            "views": 0
+            "sessions": 1,
+            "views": 1
           },
           {
             "hour": "2027010107",
@@ -147,8 +185,8 @@
           },
           {
             "hour": "2027010108",
-            "sessions": 0,
-            "views": 0
+            "sessions": 1,
+            "views": 2
           },
           {
             "hour": "2027010109",
@@ -162,13 +200,13 @@
           },
           {
             "hour": "2027010111",
-            "sessions": 0,
-            "views": 0
+            "sessions": 1,
+            "views": 1
           },
           {
             "hour": "2027010112",
-            "sessions": 0,
-            "views": 0
+            "sessions": 1,
+            "views": 3
           },
           {
             "hour": "2027010113",
@@ -177,8 +215,8 @@
           },
           {
             "hour": "2027010114",
-            "sessions": 0,
-            "views": 0
+            "sessions": 1,
+            "views": 1
           },
           {
             "hour": "2027010115",
@@ -188,7 +226,7 @@
           {
             "hour": "2027010116",
             "sessions": 0,
-            "views": 0
+            "views": 1
           },
           {
             "hour": "2027010117",
@@ -197,47 +235,77 @@
           },
           {
             "hour": "2027010118",
+            "sessions": 2,
+            "views": 2
+          },
+          {
+            "hour": "2027010119",
+            "sessions": 0,
+            "views": 1
+          },
+          {
+            "hour": "2027010120",
+            "sessions": 1,
+            "views": 2
+          },
+          {
+            "hour": "2027010121",
+            "sessions": 1,
+            "views": 1
+          },
+          {
+            "hour": "2027010122",
             "sessions": 0,
             "views": 0
           },
           {
-            "hour": "2027010119",
+            "hour": "2027010123",
+            "sessions": 0,
+            "views": 0
+          },
+          {
+            "hour": "2027010200",
+            "sessions": 0,
+            "views": 0
+          },
+          {
+            "hour": "2027010201",
             "sessions": 0,
             "views": 0
           }
         ],
         "byDay": [],
-        "humans": 0
+        "humans": 9
       },
       "google": {
-        "visitors": 12,
-        "pageviews": 14,
+        "visitors": 14,
+        "pageviews": 15,
         "purchases": 0,
         "adSpend": 0,
         "adClicks": 0,
         "topPages": [
           {
             "host": "electricbikeacademy.com",
-            "path": "/login.php",
-            "label": "electricbikeacademy.com/login.php",
-            "url": "https://electricbikeacademy.com/login.php",
-            "views": 6,
-            "visitors": 3
-          },
-          {
-            "host": "electricbikeacademy.com",
             "path": "/",
             "label": "electricbikeacademy.com/",
             "url": "https://electricbikeacademy.com/",
             "views": 4,
-            "visitors": 4
+            "visitors": 5
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/california-e-bike-laws",
             "label": "electricbikeacademy.com/california-e-bike-laws",
             "url": "https://electricbikeacademy.com/california-e-bike-laws",
-            "views": 4,
+            "views": 3,
+            "visitors": 2
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/courses.php",
+            "label": "electricbikeacademy.com/courses.php",
+            "url": "https://electricbikeacademy.com/courses.php",
+            "views": 2,
             "visitors": 3
           },
           {
@@ -245,7 +313,7 @@
             "path": "/resources/e-bike-laws-by-state-2026-2027",
             "label": "electricbikeacademy.com/resources/e-bike-laws-by-state-2026-2027",
             "url": "https://electricbikeacademy.com/resources/e-bike-laws-by-state-2026-2027",
-            "views": 3,
+            "views": 2,
             "visitors": 2
           },
           {
@@ -253,104 +321,77 @@
             "path": "/electric-scooter-laws-california",
             "label": "electricbikeacademy.com/electric-scooter-laws-california",
             "url": "https://electricbikeacademy.com/electric-scooter-laws-california",
-            "views": 2,
-            "visitors": 2
+            "views": 1,
+            "visitors": 1
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/electric-scooter-safety-checklist",
+            "label": "electricbikeacademy.com/electric-scooter-safety-checklist",
+            "url": "https://electricbikeacademy.com/electric-scooter-safety-checklist",
+            "views": 1,
+            "visitors": 1
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/login.php",
+            "label": "electricbikeacademy.com/login.php",
+            "url": "https://electricbikeacademy.com/login.php",
+            "views": 1,
+            "visitors": 1
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/schools.php",
+            "label": "electricbikeacademy.com/schools.php",
+            "url": "https://electricbikeacademy.com/schools.php",
+            "views": 1,
+            "visitors": 1
           },
           {
             "host": "nationaldrivertraining.com",
             "path": "/ElectricBikeAcademy/signup",
             "label": "nationaldrivertraining.com/ElectricBikeAcademy/signup",
             "url": "https://nationaldrivertraining.com/ElectricBikeAcademy/signup",
-            "views": 1,
+            "views": 0,
             "visitors": 1
           }
         ],
         "sources": [
           {
-            "source": "Direct / other",
-            "visitors": 7,
-            "views": 9
+            "source": "Google",
+            "visitors": 9,
+            "views": 11
           },
           {
-            "source": "Google",
-            "visitors": 6,
-            "views": 6
+            "source": "Direct / other",
+            "visitors": 3,
+            "views": 3
           },
           {
             "source": "Bing",
             "visitors": 2,
-            "views": 2
-          },
-          {
-            "source": "duckduckgo",
-            "visitors": 1,
-            "views": 2
-          },
-          {
-            "source": "electricbikeacademy.com",
-            "visitors": 1,
             "views": 1
           }
         ],
         "channels": [
           {
             "channel": "Organic Search",
-            "visitors": 9,
-            "views": 10
+            "visitors": 11,
+            "views": 12
           },
           {
             "channel": "Direct",
-            "visitors": 7,
-            "views": 9
-          },
-          {
-            "channel": "Referral",
-            "visitors": 1,
-            "views": 1
+            "visitors": 3,
+            "views": 3
           }
         ],
         "mix": {
-          "organic": 9,
+          "organic": 11,
           "paid": 0,
-          "other": 8
+          "other": 3
         },
         "byHour": [
-          {
-            "hour": "2026123120",
-            "sessions": 0,
-            "views": 0,
-            "purchases": 0
-          },
-          {
-            "hour": "2026123121",
-            "sessions": 1,
-            "views": 1,
-            "purchases": 0
-          },
-          {
-            "hour": "2026123122",
-            "sessions": 0,
-            "views": 0,
-            "purchases": 0
-          },
-          {
-            "hour": "2026123123",
-            "sessions": 2,
-            "views": 3,
-            "purchases": 0
-          },
-          {
-            "hour": "2027010100",
-            "sessions": 0,
-            "views": 0,
-            "purchases": 0
-          },
-          {
-            "hour": "2027010101",
-            "sessions": 1,
-            "views": 1,
-            "purchases": 0
-          },
           {
             "hour": "2027010102",
             "sessions": 0,
@@ -449,12 +490,48 @@
           },
           {
             "hour": "2027010118",
+            "sessions": 3,
+            "views": 2,
+            "purchases": 0
+          },
+          {
+            "hour": "2027010119",
+            "sessions": 1,
+            "views": 1,
+            "purchases": 0
+          },
+          {
+            "hour": "2027010120",
+            "sessions": 1,
+            "views": 2,
+            "purchases": 0
+          },
+          {
+            "hour": "2027010121",
+            "sessions": 1,
+            "views": 1,
+            "purchases": 0
+          },
+          {
+            "hour": "2027010122",
             "sessions": 0,
             "views": 0,
             "purchases": 0
           },
           {
-            "hour": "2027010119",
+            "hour": "2027010123",
+            "sessions": 0,
+            "views": 0,
+            "purchases": 0
+          },
+          {
+            "hour": "2027010200",
+            "sessions": 0,
+            "views": 0,
+            "purchases": 0
+          },
+          {
+            "hour": "2027010201",
             "sessions": 0,
             "views": 0,
             "purchases": 0
@@ -464,49 +541,106 @@
         "queries": [],
         "gscPages": []
       },
-      "llmSources": [],
+      "llmSources": [
+        {
+          "source": "DuckAssist",
+          "visitors": 9,
+          "views": 9
+        },
+        {
+          "source": "ChatGPT (reading as a user)",
+          "visitors": 9,
+          "views": 9
+        },
+        {
+          "source": "OpenAI search",
+          "visitors": 8,
+          "views": 8
+        },
+        {
+          "source": "Applebot",
+          "visitors": 7,
+          "views": 7
+        },
+        {
+          "source": "GPTBot",
+          "visitors": 1,
+          "views": 1
+        },
+        {
+          "source": "Amazonbot",
+          "visitors": 1,
+          "views": 1
+        }
+      ],
       "ai": {
-        "in_window": 0,
-        "total": 0,
-        "first_day": null,
-        "byAgent": [],
-        "bySection": [],
+        "in_window": 35,
+        "total": 3373,
+        "first_day": "2026-09-05",
+        "byAgent": [
+          {
+            "agent": "DuckAssist",
+            "hits": 9
+          },
+          {
+            "agent": "ChatGPT (reading as a user)",
+            "hits": 9
+          },
+          {
+            "agent": "OpenAI search",
+            "hits": 8
+          },
+          {
+            "agent": "Applebot",
+            "hits": 7
+          },
+          {
+            "agent": "GPTBot",
+            "hits": 1
+          },
+          {
+            "agent": "Amazonbot",
+            "hits": 1
+          }
+        ],
+        "bySection": [
+          {
+            "section": "Other",
+            "hits": 15
+          },
+          {
+            "section": "Sitemap + robots",
+            "hits": 14
+          },
+          {
+            "section": "Homepage",
+            "hits": 2
+          },
+          {
+            "section": "Courses",
+            "hits": 2
+          },
+          {
+            "section": "FAQ",
+            "hits": 1
+          },
+          {
+            "section": "Contact",
+            "hits": 1
+          }
+        ],
         "byHour": [
-          {
-            "hour": "2026123120",
-            "hits": 0
-          },
-          {
-            "hour": "2026123121",
-            "hits": 0
-          },
-          {
-            "hour": "2026123122",
-            "hits": 0
-          },
-          {
-            "hour": "2026123123",
-            "hits": 0
-          },
-          {
-            "hour": "2027010100",
-            "hits": 0
-          },
-          {
-            "hour": "2027010101",
-            "hits": 0
-          },
           {
             "hour": "2027010102",
             "hits": 0
           },
           {
             "hour": "2027010103",
-            "hits": 0
+            "hits": 2
           },
           {
             "hour": "2027010104",
-            "hits": 0
+            "hits": 2
           },
           {
             "hour": "2027010105",
@@ -518,7 +652,7 @@
           },
           {
             "hour": "2027010107",
-            "hits": 0
+            "hits": 2
           },
           {
             "hour": "2027010108",
@@ -526,27 +660,27 @@
           },
           {
             "hour": "2027010109",
-            "hits": 0
+            "hits": 5
           },
           {
             "hour": "2027010110",
-            "hits": 0
+            "hits": 2
           },
           {
             "hour": "2027010111",
-            "hits": 0
+            "hits": 1
           },
           {
             "hour": "2027010112",
-            "hits": 0
+            "hits": 1
           },
           {
             "hour": "2027010113",
-            "hits": 0
+            "hits": 2
           },
           {
             "hour": "2027010114",
-            "hits": 0
+            "hits": 1
           },
           {
             "hour": "2027010115",
@@ -554,7 +688,7 @@
           },
           {
             "hour": "2027010116",
-            "hits": 0
+            "hits": 2
           },
           {
             "hour": "2027010117",
@@ -566,6 +700,30 @@
           },
           {
             "hour": "2027010119",
+            "hits": 1
+          },
+          {
+            "hour": "2027010120",
+            "hits": 0
+          },
+          {
+            "hour": "2027010121",
+            "hits": 3
+          },
+          {
+            "hour": "2027010122",
+            "hits": 1
+          },
+          {
+            "hour": "2027010123",
+            "hits": 10
+          },
+          {
+            "hour": "2027010200",
+            "hits": 0
+          },
+          {
+            "hour": "2027010201",
             "hits": 0
           }
         ],
@@ -576,62 +734,194 @@
       "label": "7d",
       "hourly": false,
       "todayProcessing": false,
-      "start": "2026-12-25",
-      "end": "2026-12-31",
+      "start": "2026-12-26",
+      "end": "2027-01-01",
       "beacon": {
-        "visitors": 0,
-        "pageviews": 0,
-        "topPages": [],
-        "sources": [],
+        "visitors": 154,
+        "pageviews": 252,
+        "topPages": [
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/",
+            "label": "electricbikeacademy.com/",
+            "url": "https://electricbikeacademy.com/",
+            "views": 67,
+            "visitors": 52
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/login.php",
+            "label": "electricbikeacademy.com/login.php",
+            "url": "https://electricbikeacademy.com/login.php",
+            "views": 48,
+            "visitors": 15
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/california-e-bike-laws",
+            "label": "electricbikeacademy.com/california-e-bike-laws",
+            "url": "https://electricbikeacademy.com/california-e-bike-laws",
+            "views": 33,
+            "visitors": 31
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/electric-scooter-laws-california",
+            "label": "electricbikeacademy.com/electric-scooter-laws-california",
+            "url": "https://electricbikeacademy.com/electric-scooter-laws-california",
+            "views": 25,
+            "visitors": 22
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/schools.php",
+            "label": "electricbikeacademy.com/schools.php",
+            "url": "https://electricbikeacademy.com/schools.php",
+            "views": 17,
+            "visitors": 2
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/resources/e-bike-laws-by-state-2026-2027",
+            "label": "electricbikeacademy.com/resources/e-bike-laws-by-state-2026-2027",
+            "url": "https://electricbikeacademy.com/resources/e-bike-laws-by-state-2026-2027",
+            "views": 15,
+            "visitors": 15
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/contact.php",
+            "label": "electricbikeacademy.com/contact.php",
+            "url": "https://electricbikeacademy.com/contact.php",
+            "views": 8,
+            "visitors": 1
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/courses.php",
+            "label": "electricbikeacademy.com/courses.php",
+            "url": "https://electricbikeacademy.com/courses.php",
+            "views": 8,
+            "visitors": 2
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/faq.php",
+            "label": "electricbikeacademy.com/faq.php",
+            "url": "https://electricbikeacademy.com/faq.php",
+            "views": 7,
+            "visitors": 2
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/ebike-vs-escooter-for-teens",
+            "label": "electricbikeacademy.com/ebike-vs-escooter-for-teens",
+            "url": "https://electricbikeacademy.com/ebike-vs-escooter-for-teens",
+            "views": 5,
+            "visitors": 2
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/resources",
+            "label": "electricbikeacademy.com/resources",
+            "url": "https://electricbikeacademy.com/resources",
+            "views": 4,
+            "visitors": 1
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/ebike-ticket-diversion-safety-course",
+            "label": "electricbikeacademy.com/ebike-ticket-diversion-safety-course",
+            "url": "https://electricbikeacademy.com/ebike-ticket-diversion-safety-course",
+            "views": 3,
+            "visitors": 0
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/electric-scooter-safety-checklist",
+            "label": "electricbikeacademy.com/electric-scooter-safety-checklist",
+            "url": "https://electricbikeacademy.com/electric-scooter-safety-checklist",
+            "views": 3,
+            "visitors": 3
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/buying-an-ebike-for-your-teen",
+            "label": "electricbikeacademy.com/buying-an-ebike-for-your-teen",
+            "url": "https://electricbikeacademy.com/buying-an-ebike-for-your-teen",
+            "views": 2,
+            "visitors": 2
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/about.php",
+            "label": "electricbikeacademy.com/about.php",
+            "url": "https://electricbikeacademy.com/about.php",
+            "views": 2,
+            "visitors": 0
+          }
+        ],
+        "sources": [
+          {
+            "source": "Direct / other",
+            "visitors": 153,
+            "views": 251
+          },
+          {
+            "source": "Google",
+            "visitors": 1,
+            "views": 1
+          }
+        ],
         "byHour": [],
         "byDay": [
           {
-            "day": "2026-12-25",
-            "sessions": 0,
-            "views": 0
-          },
-          {
             "day": "2026-12-26",
-            "sessions": 0,
-            "views": 0
+            "sessions": 21,
+            "views": 24
           },
           {
             "day": "2026-12-27",
-            "sessions": 0,
-            "views": 0
+            "sessions": 19,
+            "views": 29
           },
           {
             "day": "2026-12-28",
-            "sessions": 0,
-            "views": 0
+            "sessions": 19,
+            "views": 41
           },
           {
             "day": "2026-12-29",
-            "sessions": 0,
-            "views": 0
+            "sessions": 40,
+            "views": 74
           },
           {
             "day": "2026-12-30",
-            "sessions": 0,
-            "views": 0
+            "sessions": 20,
+            "views": 27
           },
           {
             "day": "2026-12-31",
-            "sessions": 0,
-            "views": 0
+            "sessions": 17,
+            "views": 21
           },
           {
             "day": "2027-01-01",
+            "sessions": 10,
+            "views": 16
+          },
+          {
+            "day": "2027-01-02",
             "sessions": 0,
             "views": 0
           }
         ],
-        "humans": 0
+        "humans": 154
       },
       "google": {
-        "visitors": 159,
-        "pageviews": 285,
-        "purchases": 4,
+        "visitors": 158,
+        "pageviews": 257,
+        "purchases": 1,
         "adSpend": 2.72,
         "adClicks": 1,
         "topPages": [
@@ -640,32 +930,32 @@
             "path": "/",
             "label": "electricbikeacademy.com/",
             "url": "https://electricbikeacademy.com/",
-            "views": 62,
+            "views": 58,
             "visitors": 39
-          },
-          {
-            "host": "electricbikeacademy.com",
-            "path": "/login.php",
-            "label": "electricbikeacademy.com/login.php",
-            "url": "https://electricbikeacademy.com/login.php",
-            "views": 45,
-            "visitors": 10
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/california-e-bike-laws",
             "label": "electricbikeacademy.com/california-e-bike-laws",
             "url": "https://electricbikeacademy.com/california-e-bike-laws",
-            "views": 34,
-            "visitors": 31
+            "views": 31,
+            "visitors": 28
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/login.php",
+            "label": "electricbikeacademy.com/login.php",
+            "url": "https://electricbikeacademy.com/login.php",
+            "views": 30,
+            "visitors": 8
           },
           {
             "host": "nationaldrivertraining.com",
             "path": "/ElectricBikeAcademy/signup",
             "label": "nationaldrivertraining.com/ElectricBikeAcademy/signup",
             "url": "https://nationaldrivertraining.com/ElectricBikeAcademy/signup",
-            "views": 30,
-            "visitors": 19
+            "views": 26,
+            "visitors": 17
           },
           {
             "host": "electricbikeacademy.com",
@@ -688,16 +978,16 @@
             "path": "/resources/e-bike-laws-by-state-2026-2027",
             "label": "electricbikeacademy.com/resources/e-bike-laws-by-state-2026-2027",
             "url": "https://electricbikeacademy.com/resources/e-bike-laws-by-state-2026-2027",
-            "views": 13,
-            "visitors": 10
+            "views": 15,
+            "visitors": 12
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/electric-scooter-safety-checklist",
             "label": "electricbikeacademy.com/electric-scooter-safety-checklist",
             "url": "https://electricbikeacademy.com/electric-scooter-safety-checklist",
-            "views": 9,
-            "visitors": 9
+            "views": 10,
+            "visitors": 10
           },
           {
             "host": "electricbikeacademy.com",
@@ -720,16 +1010,8 @@
             "path": "/courses.php",
             "label": "electricbikeacademy.com/courses.php",
             "url": "https://electricbikeacademy.com/courses.php",
-            "views": 6,
-            "visitors": 5
-          },
-          {
-            "host": "electricbikeacademy.com",
-            "path": "/best-ebike-for-kids",
-            "label": "electricbikeacademy.com/best-ebike-for-kids",
-            "url": "https://electricbikeacademy.com/best-ebike-for-kids",
-            "views": 5,
-            "visitors": 5
+            "views": 7,
+            "visitors": 6
           },
           {
             "host": "electricbikeacademy.com",
@@ -741,46 +1023,54 @@
           },
           {
             "host": "electricbikeacademy.com",
-            "path": "/ebike-vs-escooter-for-teens",
-            "label": "electricbikeacademy.com/ebike-vs-escooter-for-teens",
-            "url": "https://electricbikeacademy.com/ebike-vs-escooter-for-teens",
-            "views": 5,
+            "path": "/best-ebike-for-kids",
+            "label": "electricbikeacademy.com/best-ebike-for-kids",
+            "url": "https://electricbikeacademy.com/best-ebike-for-kids",
+            "views": 4,
             "visitors": 4
           },
           {
-            "host": "nationaldrivertraining.com",
-            "path": "/ElectricBikeAcademy/purchase",
-            "label": "nationaldrivertraining.com/ElectricBikeAcademy/purchase",
-            "url": "https://nationaldrivertraining.com/ElectricBikeAcademy/purchase",
-            "views": 4,
-            "visitors": 4
+            "host": "electricbikeacademy.com",
+            "path": "/buying-an-ebike-for-your-teen",
+            "label": "electricbikeacademy.com/buying-an-ebike-for-your-teen",
+            "url": "https://electricbikeacademy.com/buying-an-ebike-for-your-teen",
+            "views": 3,
+            "visitors": 3
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/ebike-vs-escooter-for-teens",
+            "label": "electricbikeacademy.com/ebike-vs-escooter-for-teens",
+            "url": "https://electricbikeacademy.com/ebike-vs-escooter-for-teens",
+            "views": 3,
+            "visitors": 3
           }
         ],
         "sources": [
           {
             "source": "Google",
-            "visitors": 79,
-            "views": 136
+            "visitors": 78,
+            "views": 114
           },
           {
             "source": "Direct / other",
-            "visitors": 51,
-            "views": 78
+            "visitors": 52,
+            "views": 79
           },
           {
             "source": "Bing",
-            "visitors": 7,
-            "views": 14
-          },
-          {
-            "source": "Facebook",
-            "visitors": 5,
-            "views": 5
+            "visitors": 8,
+            "views": 10
           },
           {
             "source": "eba-git-cursor-lawmakers-page-draft-88ab-nm-c283.vercel.app",
             "visitors": 4,
             "views": 29
+          },
+          {
+            "source": "Facebook",
+            "visitors": 4,
+            "views": 4
           },
           {
             "source": "duckduckgo",
@@ -799,8 +1089,8 @@
           },
           {
             "source": "Yahoo",
-            "visitors": 3,
-            "views": 4
+            "visitors": 2,
+            "views": 2
           },
           {
             "source": "youtube.com",
@@ -811,18 +1101,18 @@
         "channels": [
           {
             "channel": "Organic Search",
-            "visitors": 90,
-            "views": 156
+            "visitors": 89,
+            "views": 128
           },
           {
             "channel": "Direct",
-            "visitors": 50,
-            "views": 78
+            "visitors": 51,
+            "views": 79
           },
           {
             "channel": "Referral",
-            "visitors": 11,
-            "views": 43
+            "visitors": 10,
+            "views": 42
           },
           {
             "channel": "Organic Social",
@@ -851,21 +1141,12 @@
           }
         ],
         "mix": {
-          "organic": 95,
+          "organic": 94,
           "paid": 1,
           "other": 63
         },
         "byHour": [],
         "byDay": [
-          {
-            "day": "2026-12-25",
-            "sessions": 15,
-            "users": 14,
-            "views": 43,
-            "purchases": 3,
-            "spend": 0,
-            "adClicks": 0
-          },
           {
             "day": "2026-12-26",
             "sessions": 19,
@@ -919,26 +1200,35 @@
             "purchases": 0,
             "spend": 0,
             "adClicks": 0
+          },
+          {
+            "day": "2027-01-01",
+            "sessions": 14,
+            "users": 12,
+            "views": 15,
+            "purchases": 0,
+            "spend": 0,
+            "adClicks": 0
           }
         ],
         "queries": [
           {
             "query": "2027 e bike laws",
             "clicks": 3,
-            "impressions": 29,
-            "position": 2.8
+            "impressions": 25,
+            "position": 2.6
           },
           {
             "query": "electric bike academy",
             "clicks": 3,
-            "impressions": 25,
+            "impressions": 21,
             "position": 2.2
           },
           {
             "query": "new ebike law 2027",
             "clicks": 2,
-            "impressions": 68,
-            "position": 5.2
+            "impressions": 64,
+            "position": 5.1
           },
           {
             "query": "are they legal",
@@ -949,14 +1239,14 @@
           {
             "query": "can a 13 year old ride an electric scooter",
             "clicks": 1,
-            "impressions": 3,
-            "position": 2.0
+            "impressions": 2,
+            "position": 2.5
           },
           {
             "query": "e bike laws",
             "clicks": 1,
-            "impressions": 8,
-            "position": 6.0
+            "impressions": 7,
+            "position": 5.3
           },
           {
             "query": "e bike laws 2027",
@@ -971,12 +1261,6 @@
             "position": 1.0
           },
           {
-            "query": "ebike laws california 2027",
-            "clicks": 1,
-            "impressions": 15,
-            "position": 4.2
-          },
-          {
             "query": "electric scooter age range",
             "clicks": 1,
             "impressions": 2,
@@ -989,126 +1273,253 @@
             "position": 7.3
           },
           {
-            "query": "with my 4 year old",
-            "clicks": 1,
+            "query": "15",
+            "clicks": 0,
+            "impressions": 2,
+            "position": 3.5
+          },
+          {
+            "query": "2026?",
+            "clicks": 0,
             "impressions": 1,
-            "position": 2.0
+            "position": 9.0
           }
         ],
         "gscPages": [
           {
             "page": "electricbikeacademy.com/california-e-bike-laws",
             "url": "https://electricbikeacademy.com/california-e-bike-laws",
-            "clicks": 23,
-            "impressions": 3368
+            "clicks": 20,
+            "impressions": 2893
           },
           {
             "page": "electricbikeacademy.com/electric-scooter-laws-california",
             "url": "https://electricbikeacademy.com/electric-scooter-laws-california",
-            "clicks": 19,
-            "impressions": 2329
+            "clicks": 18,
+            "impressions": 1820
           },
           {
             "page": "electricbikeacademy.com/",
             "url": "https://electricbikeacademy.com/",
-            "clicks": 14,
-            "impressions": 447
+            "clicks": 13,
+            "impressions": 386
           },
           {
             "page": "www.electricbikeacademy.com/",
             "url": "https://www.electricbikeacademy.com/",
-            "clicks": 8,
-            "impressions": 135
+            "clicks": 5,
+            "impressions": 105
           },
           {
             "page": "electricbikeacademy.com/resources/e-bike-laws-by-state-2026-2027",
             "url": "https://electricbikeacademy.com/resources/e-bike-laws-by-state-2026-2027",
             "clicks": 4,
-            "impressions": 792
+            "impressions": 674
           },
           {
             "page": "electricbikeacademy.com/courses.php",
             "url": "https://electricbikeacademy.com/courses.php",
             "clicks": 3,
-            "impressions": 80
+            "impressions": 69
           },
           {
             "page": "electricbikeacademy.com/best-ebike-for-kids",
             "url": "https://electricbikeacademy.com/best-ebike-for-kids",
             "clicks": 2,
-            "impressions": 460
+            "impressions": 371
           },
           {
             "page": "electricbikeacademy.com/guides/ebike-safety-course.php",
             "url": "https://electricbikeacademy.com/guides/ebike-safety-course.php",
             "clicks": 2,
-            "impressions": 78
+            "impressions": 64
           },
           {
             "page": "electricbikeacademy.com/ebike-vs-escooter-for-teens",
             "url": "https://electricbikeacademy.com/ebike-vs-escooter-for-teens",
             "clicks": 1,
-            "impressions": 241
+            "impressions": 187
           },
           {
             "page": "electricbikeacademy.com/schools.php",
             "url": "https://electricbikeacademy.com/schools.php",
             "clicks": 1,
-            "impressions": 36
+            "impressions": 33
           },
           {
             "page": "electricbikeacademy.com/#price-cards",
             "url": "https://electricbikeacademy.com/#price-cards",
             "clicks": 0,
-            "impressions": 16
+            "impressions": 15
           },
           {
             "page": "electricbikeacademy.com/about.php",
             "url": "https://electricbikeacademy.com/about.php",
             "clicks": 0,
-            "impressions": 22
+            "impressions": 19
           }
         ]
       },
-      "llmSources": [],
+      "llmSources": [
+        {
+          "source": "OpenAI search",
+          "visitors": 55,
+          "views": 55
+        },
+        {
+          "source": "Applebot",
+          "visitors": 27,
+          "views": 27
+        },
+        {
+          "source": "ChatGPT (reading as a user)",
+          "visitors": 24,
+          "views": 24
+        },
+        {
+          "source": "DuckAssist",
+          "visitors": 24,
+          "views": 24
+        },
+        {
+          "source": "Amazonbot",
+          "visitors": 16,
+          "views": 16
+        },
+        {
+          "source": "Claude (user)",
+          "visitors": 14,
+          "views": 14
+        },
+        {
+          "source": "GPTBot",
+          "visitors": 4,
+          "views": 4
+        },
+        {
+          "source": "Grok",
+          "visitors": 3,
+          "views": 3
+        },
+        {
+          "source": "You.com",
+          "visitors": 2,
+          "views": 2
+        },
+        {
+          "source": "Google AI",
+          "visitors": 1,
+          "views": 1
+        }
+      ],
       "ai": {
-        "in_window": 0,
-        "total": 0,
-        "first_day": null,
-        "byAgent": [],
-        "bySection": [],
+        "in_window": 170,
+        "total": 3373,
+        "first_day": "2026-09-05",
+        "byAgent": [
+          {
+            "agent": "OpenAI search",
+            "hits": 55
+          },
+          {
+            "agent": "Applebot",
+            "hits": 27
+          },
+          {
+            "agent": "ChatGPT (reading as a user)",
+            "hits": 24
+          },
+          {
+            "agent": "DuckAssist",
+            "hits": 24
+          },
+          {
+            "agent": "Amazonbot",
+            "hits": 16
+          },
+          {
+            "agent": "Claude (user)",
+            "hits": 14
+          },
+          {
+            "agent": "GPTBot",
+            "hits": 4
+          },
+          {
+            "agent": "Grok",
+            "hits": 3
+          },
+          {
+            "agent": "You.com",
+            "hits": 2
+          },
+          {
+            "agent": "Google AI",
+            "hits": 1
+          }
+        ],
+        "bySection": [
+          {
+            "section": "Sitemap + robots",
+            "hits": 86
+          },
+          {
+            "section": "Other",
+            "hits": 64
+          },
+          {
+            "section": "Homepage",
+            "hits": 9
+          },
+          {
+            "section": "Courses",
+            "hits": 6
+          },
+          {
+            "section": "FAQ",
+            "hits": 3
+          },
+          {
+            "section": "About",
+            "hits": 1
+          },
+          {
+            "section": "Contact",
+            "hits": 1
+          }
+        ],
         "byHour": [],
         "byDay": [
           {
-            "day": "2026-12-25",
-            "hits": 0
-          },
-          {
             "day": "2026-12-26",
-            "hits": 0
+            "hits": 24
           },
           {
             "day": "2026-12-27",
-            "hits": 0
+            "hits": 11
           },
           {
             "day": "2026-12-28",
-            "hits": 0
+            "hits": 24
           },
           {
             "day": "2026-12-29",
-            "hits": 0
+            "hits": 16
           },
           {
             "day": "2026-12-30",
-            "hits": 0
+            "hits": 19
           },
           {
             "day": "2026-12-31",
-            "hits": 0
+            "hits": 30
           },
           {
             "day": "2027-01-01",
+            "hits": 36
+          },
+          {
+            "day": "2027-01-02",
             "hits": 0
           }
         ]
@@ -1118,176 +1529,313 @@
       "label": "30d",
       "hourly": false,
       "todayProcessing": false,
-      "start": "2026-12-02",
-      "end": "2026-12-31",
+      "start": "2026-12-03",
+      "end": "2027-01-01",
       "beacon": {
-        "visitors": 0,
-        "pageviews": 0,
-        "topPages": [],
-        "sources": [],
+        "visitors": 744,
+        "pageviews": 1044,
+        "topPages": [
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/",
+            "label": "electricbikeacademy.com/",
+            "url": "https://electricbikeacademy.com/",
+            "views": 276,
+            "visitors": 227
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/california-e-bike-laws",
+            "label": "electricbikeacademy.com/california-e-bike-laws",
+            "url": "https://electricbikeacademy.com/california-e-bike-laws",
+            "views": 154,
+            "visitors": 139
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/electric-scooter-laws-california",
+            "label": "electricbikeacademy.com/electric-scooter-laws-california",
+            "url": "https://electricbikeacademy.com/electric-scooter-laws-california",
+            "views": 115,
+            "visitors": 106
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/login.php",
+            "label": "electricbikeacademy.com/login.php",
+            "url": "https://electricbikeacademy.com/login.php",
+            "views": 115,
+            "visitors": 33
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/resources/e-bike-laws-by-state-2026-2027",
+            "label": "electricbikeacademy.com/resources/e-bike-laws-by-state-2026-2027",
+            "url": "https://electricbikeacademy.com/resources/e-bike-laws-by-state-2026-2027",
+            "views": 89,
+            "visitors": 78
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/schools.php",
+            "label": "electricbikeacademy.com/schools.php",
+            "url": "https://electricbikeacademy.com/schools.php",
+            "views": 60,
+            "visitors": 16
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/ebike-vs-escooter-for-teens",
+            "label": "electricbikeacademy.com/ebike-vs-escooter-for-teens",
+            "url": "https://electricbikeacademy.com/ebike-vs-escooter-for-teens",
+            "views": 42,
+            "visitors": 28
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/best-ebike-for-kids",
+            "label": "electricbikeacademy.com/best-ebike-for-kids",
+            "url": "https://electricbikeacademy.com/best-ebike-for-kids",
+            "views": 39,
+            "visitors": 34
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/courses.php",
+            "label": "electricbikeacademy.com/courses.php",
+            "url": "https://electricbikeacademy.com/courses.php",
+            "views": 28,
+            "visitors": 13
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/contact.php",
+            "label": "electricbikeacademy.com/contact.php",
+            "url": "https://electricbikeacademy.com/contact.php",
+            "views": 27,
+            "visitors": 11
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/buying-an-ebike-for-your-teen",
+            "label": "electricbikeacademy.com/buying-an-ebike-for-your-teen",
+            "url": "https://electricbikeacademy.com/buying-an-ebike-for-your-teen",
+            "views": 20,
+            "visitors": 15
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/electric-scooter-safety-checklist",
+            "label": "electricbikeacademy.com/electric-scooter-safety-checklist",
+            "url": "https://electricbikeacademy.com/electric-scooter-safety-checklist",
+            "views": 14,
+            "visitors": 13
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/ebike-ticket-diversion-safety-course",
+            "label": "electricbikeacademy.com/ebike-ticket-diversion-safety-course",
+            "url": "https://electricbikeacademy.com/ebike-ticket-diversion-safety-course",
+            "views": 13,
+            "visitors": 2
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/resources",
+            "label": "electricbikeacademy.com/resources",
+            "url": "https://electricbikeacademy.com/resources",
+            "views": 12,
+            "visitors": 6
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/faq.php",
+            "label": "electricbikeacademy.com/faq.php",
+            "url": "https://electricbikeacademy.com/faq.php",
+            "views": 12,
+            "visitors": 5
+          }
+        ],
+        "sources": [
+          {
+            "source": "Direct / other",
+            "visitors": 739,
+            "views": 1039
+          },
+          {
+            "source": "Google",
+            "visitors": 3,
+            "views": 3
+          },
+          {
+            "source": "ig",
+            "visitors": 2,
+            "views": 2
+          }
+        ],
         "byHour": [],
         "byDay": [
           {
-            "day": "2026-12-02",
-            "sessions": 0,
-            "views": 0
-          },
-          {
             "day": "2026-12-03",
-            "sessions": 0,
-            "views": 0
+            "sessions": 27,
+            "views": 45
           },
           {
             "day": "2026-12-04",
-            "sessions": 0,
-            "views": 0
+            "sessions": 27,
+            "views": 33
           },
           {
             "day": "2026-12-05",
-            "sessions": 0,
-            "views": 0
+            "sessions": 23,
+            "views": 23
           },
           {
             "day": "2026-12-06",
-            "sessions": 0,
-            "views": 0
+            "sessions": 19,
+            "views": 22
           },
           {
             "day": "2026-12-07",
-            "sessions": 0,
-            "views": 0
+            "sessions": 25,
+            "views": 32
           },
           {
             "day": "2026-12-08",
-            "sessions": 0,
-            "views": 0
+            "sessions": 42,
+            "views": 62
           },
           {
             "day": "2026-12-09",
-            "sessions": 0,
-            "views": 0
+            "sessions": 44,
+            "views": 67
           },
           {
             "day": "2026-12-10",
-            "sessions": 0,
-            "views": 0
+            "sessions": 58,
+            "views": 76
           },
           {
             "day": "2026-12-11",
-            "sessions": 0,
-            "views": 0
+            "sessions": 39,
+            "views": 46
           },
           {
             "day": "2026-12-12",
-            "sessions": 0,
-            "views": 0
+            "sessions": 38,
+            "views": 63
           },
           {
             "day": "2026-12-13",
-            "sessions": 0,
-            "views": 0
+            "sessions": 26,
+            "views": 37
           },
           {
             "day": "2026-12-14",
-            "sessions": 0,
-            "views": 0
+            "sessions": 28,
+            "views": 43
           },
           {
             "day": "2026-12-15",
-            "sessions": 0,
-            "views": 0
+            "sessions": 22,
+            "views": 25
           },
           {
             "day": "2026-12-16",
-            "sessions": 0,
-            "views": 0
+            "sessions": 27,
+            "views": 38
           },
           {
             "day": "2026-12-17",
-            "sessions": 0,
-            "views": 0
+            "sessions": 35,
+            "views": 45
           },
           {
             "day": "2026-12-18",
-            "sessions": 0,
-            "views": 0
+            "sessions": 17,
+            "views": 23
           },
           {
             "day": "2026-12-19",
-            "sessions": 0,
-            "views": 0
+            "sessions": 9,
+            "views": 9
           },
           {
             "day": "2026-12-20",
-            "sessions": 0,
-            "views": 0
+            "sessions": 13,
+            "views": 14
           },
           {
             "day": "2026-12-21",
-            "sessions": 0,
-            "views": 0
+            "sessions": 15,
+            "views": 21
           },
           {
             "day": "2026-12-22",
-            "sessions": 0,
-            "views": 0
+            "sessions": 15,
+            "views": 16
           },
           {
             "day": "2026-12-23",
-            "sessions": 0,
-            "views": 0
+            "sessions": 13,
+            "views": 17
           },
           {
             "day": "2026-12-24",
-            "sessions": 0,
-            "views": 0
+            "sessions": 10,
+            "views": 13
           },
           {
             "day": "2026-12-25",
-            "sessions": 0,
-            "views": 0
+            "sessions": 21,
+            "views": 37
           },
           {
             "day": "2026-12-26",
-            "sessions": 0,
-            "views": 0
+            "sessions": 21,
+            "views": 24
           },
           {
             "day": "2026-12-27",
-            "sessions": 0,
-            "views": 0
+            "sessions": 19,
+            "views": 29
           },
           {
             "day": "2026-12-28",
-            "sessions": 0,
-            "views": 0
+            "sessions": 19,
+            "views": 41
           },
           {
             "day": "2026-12-29",
-            "sessions": 0,
-            "views": 0
+            "sessions": 40,
+            "views": 74
           },
           {
             "day": "2026-12-30",
-            "sessions": 0,
-            "views": 0
+            "sessions": 20,
+            "views": 27
           },
           {
             "day": "2026-12-31",
-            "sessions": 0,
-            "views": 0
+            "sessions": 17,
+            "views": 21
           },
           {
             "day": "2027-01-01",
+            "sessions": 10,
+            "views": 16
+          },
+          {
+            "day": "2027-01-02",
             "sessions": 0,
             "views": 0
           }
         ],
-        "humans": 0
+        "humans": 744
       },
       "google": {
-        "visitors": 704,
-        "pageviews": 1045,
+        "visitors": 701,
+        "pageviews": 1042,
         "purchases": 14,
         "adSpend": 2.72,
         "adClicks": 1,
@@ -1297,8 +1845,8 @@
             "path": "/",
             "label": "electricbikeacademy.com/",
             "url": "https://electricbikeacademy.com/",
-            "views": 247,
-            "visitors": 168
+            "views": 244,
+            "visitors": 164
           },
           {
             "host": "electricbikeacademy.com",
@@ -1313,7 +1861,7 @@
             "path": "/login.php",
             "label": "electricbikeacademy.com/login.php",
             "url": "https://electricbikeacademy.com/login.php",
-            "views": 109,
+            "views": 110,
             "visitors": 28
           },
           {
@@ -1321,16 +1869,16 @@
             "path": "/electric-scooter-laws-california",
             "label": "electricbikeacademy.com/electric-scooter-laws-california",
             "url": "https://electricbikeacademy.com/electric-scooter-laws-california",
-            "views": 104,
-            "visitors": 94
+            "views": 102,
+            "visitors": 92
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/resources/e-bike-laws-by-state-2026-2027",
             "label": "electricbikeacademy.com/resources/e-bike-laws-by-state-2026-2027",
             "url": "https://electricbikeacademy.com/resources/e-bike-laws-by-state-2026-2027",
-            "views": 87,
-            "visitors": 74
+            "views": 89,
+            "visitors": 76
           },
           {
             "host": "nationaldrivertraining.com",
@@ -1346,15 +1894,15 @@
             "label": "electricbikeacademy.com/schools.php",
             "url": "https://electricbikeacademy.com/schools.php",
             "views": 59,
-            "visitors": 43
+            "visitors": 44
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/ebike-vs-escooter-for-teens",
             "label": "electricbikeacademy.com/ebike-vs-escooter-for-teens",
             "url": "https://electricbikeacademy.com/ebike-vs-escooter-for-teens",
-            "views": 38,
-            "visitors": 37
+            "views": 37,
+            "visitors": 36
           },
           {
             "host": "electricbikeacademy.com",
@@ -1369,8 +1917,8 @@
             "path": "/courses.php",
             "label": "electricbikeacademy.com/courses.php",
             "url": "https://electricbikeacademy.com/courses.php",
-            "views": 24,
-            "visitors": 22
+            "views": 25,
+            "visitors": 23
           },
           {
             "host": "electricbikeacademy.com",
@@ -1382,19 +1930,19 @@
           },
           {
             "host": "electricbikeacademy.com",
+            "path": "/electric-scooter-safety-checklist",
+            "label": "electricbikeacademy.com/electric-scooter-safety-checklist",
+            "url": "https://electricbikeacademy.com/electric-scooter-safety-checklist",
+            "views": 18,
+            "visitors": 17
+          },
+          {
+            "host": "electricbikeacademy.com",
             "path": "/ebike-ticket-diversion-safety-course",
             "label": "electricbikeacademy.com/ebike-ticket-diversion-safety-course",
             "url": "https://electricbikeacademy.com/ebike-ticket-diversion-safety-course",
             "views": 17,
             "visitors": 7
-          },
-          {
-            "host": "electricbikeacademy.com",
-            "path": "/electric-scooter-safety-checklist",
-            "label": "electricbikeacademy.com/electric-scooter-safety-checklist",
-            "url": "https://electricbikeacademy.com/electric-scooter-safety-checklist",
-            "views": 17,
-            "visitors": 16
           },
           {
             "host": "electricbikeacademy.com",
@@ -1416,18 +1964,18 @@
         "sources": [
           {
             "source": "Google",
-            "visitors": 316,
+            "visitors": 314,
             "views": 434
           },
           {
             "source": "Direct / other",
-            "visitors": 248,
-            "views": 356
+            "visitors": 244,
+            "views": 352
           },
           {
             "source": "Bing",
-            "visitors": 29,
-            "views": 38
+            "visitors": 31,
+            "views": 39
           },
           {
             "source": "youtube.com",
@@ -1479,12 +2027,12 @@
           {
             "channel": "Organic Search",
             "visitors": 356,
-            "views": 486
+            "views": 487
           },
           {
             "channel": "Direct",
-            "visitors": 246,
-            "views": 356
+            "visitors": 242,
+            "views": 352
           },
           {
             "channel": "Referral",
@@ -1525,19 +2073,10 @@
         "mix": {
           "organic": 387,
           "paid": 5,
-          "other": 311
+          "other": 307
         },
         "byHour": [],
         "byDay": [
-          {
-            "day": "2026-12-02",
-            "sessions": 17,
-            "users": 18,
-            "views": 18,
-            "purchases": 0,
-            "spend": 0,
-            "adClicks": 0
-          },
           {
             "day": "2026-12-03",
             "sessions": 19,
@@ -1798,6 +2337,15 @@
             "purchases": 0,
             "spend": 0,
             "adClicks": 0
+          },
+          {
+            "day": "2027-01-01",
+            "sessions": 14,
+            "users": 12,
+            "views": 15,
+            "purchases": 0,
+            "spend": 0,
+            "adClicks": 0
           }
         ],
         "queries": [
@@ -1810,26 +2358,20 @@
           {
             "query": "2027 e bike laws",
             "clicks": 5,
-            "impressions": 89,
+            "impressions": 88,
             "position": 3.8
           },
           {
             "query": "best ebikes for kids",
             "clicks": 3,
-            "impressions": 40,
-            "position": 17.6
+            "impressions": 39,
+            "position": 17.7
           },
           {
             "query": "e bike laws",
             "clicks": 3,
-            "impressions": 67,
-            "position": 13.4
-          },
-          {
-            "query": "e bike safety course",
-            "clicks": 3,
-            "impressions": 34,
-            "position": 7.5
+            "impressions": 64,
+            "position": 13.7
           },
           {
             "query": "2027 ebike laws",
@@ -1838,10 +2380,10 @@
             "position": 2.5
           },
           {
-            "query": "e bike safety class near me",
+            "query": "e bike safety course",
             "clicks": 2,
-            "impressions": 3,
-            "position": 5.7
+            "impressions": 29,
+            "position": 7.5
           },
           {
             "query": "ebike laws 2027",
@@ -1852,7 +2394,7 @@
           {
             "query": "new ebike law 2027",
             "clicks": 2,
-            "impressions": 179,
+            "impressions": 174,
             "position": 4.3
           },
           {
@@ -1872,214 +2414,390 @@
             "clicks": 1,
             "impressions": 44,
             "position": 14.9
+          },
+          {
+            "query": "best electric bike for kids",
+            "clicks": 1,
+            "impressions": 32,
+            "position": 18.7
           }
         ],
         "gscPages": [
           {
             "page": "electricbikeacademy.com/california-e-bike-laws",
             "url": "https://electricbikeacademy.com/california-e-bike-laws",
-            "clicks": 88,
-            "impressions": 12770
+            "clicks": 86,
+            "impressions": 12390
           },
           {
             "page": "electricbikeacademy.com/electric-scooter-laws-california",
             "url": "https://electricbikeacademy.com/electric-scooter-laws-california",
-            "clicks": 78,
-            "impressions": 7875
+            "clicks": 75,
+            "impressions": 7674
           },
           {
             "page": "electricbikeacademy.com/",
             "url": "https://electricbikeacademy.com/",
-            "clicks": 39,
-            "impressions": 1935
+            "clicks": 37,
+            "impressions": 1882
           },
           {
             "page": "electricbikeacademy.com/best-ebike-for-kids",
             "url": "https://electricbikeacademy.com/best-ebike-for-kids",
             "clicks": 22,
-            "impressions": 2420
+            "impressions": 2362
           },
           {
             "page": "electricbikeacademy.com/resources/e-bike-laws-by-state-2026-2027",
             "url": "https://electricbikeacademy.com/resources/e-bike-laws-by-state-2026-2027",
             "clicks": 20,
-            "impressions": 2658
+            "impressions": 2608
           },
           {
             "page": "www.electricbikeacademy.com/",
             "url": "https://www.electricbikeacademy.com/",
-            "clicks": 19,
-            "impressions": 471
+            "clicks": 18,
+            "impressions": 461
           },
           {
             "page": "electricbikeacademy.com/ebike-vs-escooter-for-teens",
             "url": "https://electricbikeacademy.com/ebike-vs-escooter-for-teens",
-            "clicks": 12,
-            "impressions": 1559
+            "clicks": 11,
+            "impressions": 1485
           },
           {
             "page": "electricbikeacademy.com/courses.php",
             "url": "https://electricbikeacademy.com/courses.php",
             "clicks": 6,
-            "impressions": 267
+            "impressions": 261
           },
           {
             "page": "electricbikeacademy.com/schools.php",
             "url": "https://electricbikeacademy.com/schools.php",
             "clicks": 5,
-            "impressions": 200
+            "impressions": 191
           },
           {
             "page": "electricbikeacademy.com/guides/ebike-safety-course.php",
             "url": "https://electricbikeacademy.com/guides/ebike-safety-course.php",
             "clicks": 4,
-            "impressions": 211
+            "impressions": 201
           },
           {
             "page": "electricbikeacademy.com/electric-scooter-safety-checklist",
             "url": "https://electricbikeacademy.com/electric-scooter-safety-checklist",
             "clicks": 1,
-            "impressions": 743
+            "impressions": 727
           },
           {
-            "page": "electricbikeacademy.com/guides/",
-            "url": "https://electricbikeacademy.com/guides/",
-            "clicks": 1,
-            "impressions": 68
+            "page": "http://electricbikeacademy.com/",
+            "url": "http://electricbikeacademy.com/",
+            "clicks": 0,
+            "impressions": 2
           }
         ]
       },
-      "llmSources": [],
+      "llmSources": [
+        {
+          "source": "OpenAI search",
+          "visitors": 223,
+          "views": 223
+        },
+        {
+          "source": "PerplexityBot",
+          "visitors": 103,
+          "views": 103
+        },
+        {
+          "source": "DuckAssist",
+          "visitors": 97,
+          "views": 97
+        },
+        {
+          "source": "Applebot",
+          "visitors": 89,
+          "views": 89
+        },
+        {
+          "source": "Amazonbot",
+          "visitors": 67,
+          "views": 67
+        },
+        {
+          "source": "ChatGPT (reading as a user)",
+          "visitors": 58,
+          "views": 58
+        },
+        {
+          "source": "ClaudeBot",
+          "visitors": 42,
+          "views": 42
+        },
+        {
+          "source": "GPTBot",
+          "visitors": 40,
+          "views": 40
+        },
+        {
+          "source": "Bytespider",
+          "visitors": 27,
+          "views": 27
+        },
+        {
+          "source": "Claude (user)",
+          "visitors": 27,
+          "views": 27
+        },
+        {
+          "source": "You.com",
+          "visitors": 15,
+          "views": 15
+        },
+        {
+          "source": "Google AI",
+          "visitors": 13,
+          "views": 13
+        },
+        {
+          "source": "Common Crawl",
+          "visitors": 7,
+          "views": 7
+        },
+        {
+          "source": "Grok",
+          "visitors": 7,
+          "views": 7
+        },
+        {
+          "source": "Meta AI",
+          "visitors": 5,
+          "views": 5
+        }
+      ],
       "ai": {
-        "in_window": 0,
-        "total": 0,
-        "first_day": null,
-        "byAgent": [],
-        "bySection": [],
+        "in_window": 820,
+        "total": 3373,
+        "first_day": "2026-09-05",
+        "byAgent": [
+          {
+            "agent": "OpenAI search",
+            "hits": 223
+          },
+          {
+            "agent": "PerplexityBot",
+            "hits": 103
+          },
+          {
+            "agent": "DuckAssist",
+            "hits": 97
+          },
+          {
+            "agent": "Applebot",
+            "hits": 89
+          },
+          {
+            "agent": "Amazonbot",
+            "hits": 67
+          },
+          {
+            "agent": "ChatGPT (reading as a user)",
+            "hits": 58
+          },
+          {
+            "agent": "ClaudeBot",
+            "hits": 42
+          },
+          {
+            "agent": "GPTBot",
+            "hits": 40
+          },
+          {
+            "agent": "Bytespider",
+            "hits": 27
+          },
+          {
+            "agent": "Claude (user)",
+            "hits": 27
+          },
+          {
+            "agent": "You.com",
+            "hits": 15
+          },
+          {
+            "agent": "Google AI",
+            "hits": 13
+          },
+          {
+            "agent": "Common Crawl",
+            "hits": 7
+          },
+          {
+            "agent": "Grok",
+            "hits": 7
+          },
+          {
+            "agent": "Meta AI",
+            "hits": 5
+          }
+        ],
+        "bySection": [
+          {
+            "section": "Sitemap + robots",
+            "hits": 430
+          },
+          {
+            "section": "Other",
+            "hits": 280
+          },
+          {
+            "section": "Homepage",
+            "hits": 58
+          },
+          {
+            "section": "Courses",
+            "hits": 22
+          },
+          {
+            "section": "FAQ",
+            "hits": 11
+          },
+          {
+            "section": "About",
+            "hits": 10
+          },
+          {
+            "section": "Contact",
+            "hits": 5
+          },
+          {
+            "section": "Login",
+            "hits": 4
+          }
+        ],
         "byHour": [],
         "byDay": [
           {
-            "day": "2026-12-02",
-            "hits": 0
-          },
-          {
             "day": "2026-12-03",
-            "hits": 0
+            "hits": 34
           },
           {
             "day": "2026-12-04",
-            "hits": 0
+            "hits": 32
           },
           {
             "day": "2026-12-05",
-            "hits": 0
+            "hits": 17
           },
           {
             "day": "2026-12-06",
-            "hits": 0
+            "hits": 24
           },
           {
             "day": "2026-12-07",
-            "hits": 0
+            "hits": 42
           },
           {
             "day": "2026-12-08",
-            "hits": 0
+            "hits": 25
           },
           {
             "day": "2026-12-09",
-            "hits": 0
+            "hits": 33
           },
           {
             "day": "2026-12-10",
-            "hits": 0
+            "hits": 31
           },
           {
             "day": "2026-12-11",
-            "hits": 0
+            "hits": 33
           },
           {
             "day": "2026-12-12",
-            "hits": 0
+            "hits": 31
           },
           {
             "day": "2026-12-13",
-            "hits": 0
+            "hits": 25
           },
           {
             "day": "2026-12-14",
-            "hits": 0
+            "hits": 27
           },
           {
             "day": "2026-12-15",
-            "hits": 0
+            "hits": 25
           },
           {
             "day": "2026-12-16",
-            "hits": 0
+            "hits": 35
           },
           {
             "day": "2026-12-17",
-            "hits": 0
+            "hits": 23
           },
           {
             "day": "2026-12-18",
-            "hits": 0
+            "hits": 19
           },
           {
             "day": "2026-12-19",
-            "hits": 0
+            "hits": 41
           },
           {
             "day": "2026-12-20",
-            "hits": 0
+            "hits": 17
           },
           {
             "day": "2026-12-21",
-            "hits": 0
+            "hits": 23
           },
           {
             "day": "2026-12-22",
-            "hits": 0
+            "hits": 20
           },
           {
             "day": "2026-12-23",
-            "hits": 0
+            "hits": 34
           },
           {
             "day": "2026-12-24",
-            "hits": 0
+            "hits": 22
           },
           {
             "day": "2026-12-25",
-            "hits": 0
+            "hits": 34
           },
           {
             "day": "2026-12-26",
-            "hits": 0
+            "hits": 24
           },
           {
             "day": "2026-12-27",
-            "hits": 0
+            "hits": 11
           },
           {
             "day": "2026-12-28",
-            "hits": 0
+            "hits": 24
           },
           {
             "day": "2026-12-29",
-            "hits": 0
+            "hits": 16
           },
           {
             "day": "2026-12-30",
-            "hits": 0
+            "hits": 19
           },
           {
             "day": "2026-12-31",
-            "hits": 0
+            "hits": 30
           },
           {
             "day": "2027-01-01",
+            "hits": 36
+          },
+          {
+            "day": "2027-01-02",
             "hits": 0
           }
         ]
@@ -2089,477 +2807,619 @@
       "label": "90d",
       "hourly": false,
       "todayProcessing": false,
-      "start": "2026-10-03",
-      "end": "2026-12-31",
+      "start": "2026-10-04",
+      "end": "2027-01-01",
       "beacon": {
-        "visitors": 0,
-        "pageviews": 0,
-        "topPages": [],
-        "sources": [],
+        "visitors": 1722,
+        "pageviews": 2580,
+        "topPages": [
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/",
+            "label": "electricbikeacademy.com/",
+            "url": "https://electricbikeacademy.com/",
+            "views": 879,
+            "visitors": 698
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/california-e-bike-laws",
+            "label": "electricbikeacademy.com/california-e-bike-laws",
+            "url": "https://electricbikeacademy.com/california-e-bike-laws",
+            "views": 405,
+            "visitors": 325
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/login.php",
+            "label": "electricbikeacademy.com/login.php",
+            "url": "https://electricbikeacademy.com/login.php",
+            "views": 257,
+            "visitors": 77
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/schools.php",
+            "label": "electricbikeacademy.com/schools.php",
+            "url": "https://electricbikeacademy.com/schools.php",
+            "views": 221,
+            "visitors": 87
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/electric-scooter-laws-california",
+            "label": "electricbikeacademy.com/electric-scooter-laws-california",
+            "url": "https://electricbikeacademy.com/electric-scooter-laws-california",
+            "views": 146,
+            "visitors": 133
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/resources/e-bike-laws-by-state-2026-2027",
+            "label": "electricbikeacademy.com/resources/e-bike-laws-by-state-2026-2027",
+            "url": "https://electricbikeacademy.com/resources/e-bike-laws-by-state-2026-2027",
+            "views": 125,
+            "visitors": 105
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/contact.php",
+            "label": "electricbikeacademy.com/contact.php",
+            "url": "https://electricbikeacademy.com/contact.php",
+            "views": 94,
+            "visitors": 28
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/best-ebike-for-kids",
+            "label": "electricbikeacademy.com/best-ebike-for-kids",
+            "url": "https://electricbikeacademy.com/best-ebike-for-kids",
+            "views": 68,
+            "visitors": 50
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/courses.php",
+            "label": "electricbikeacademy.com/courses.php",
+            "url": "https://electricbikeacademy.com/courses.php",
+            "views": 64,
+            "visitors": 36
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/buying-an-ebike-for-your-teen",
+            "label": "electricbikeacademy.com/buying-an-ebike-for-your-teen",
+            "url": "https://electricbikeacademy.com/buying-an-ebike-for-your-teen",
+            "views": 58,
+            "visitors": 29
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/ebike-vs-escooter-for-teens",
+            "label": "electricbikeacademy.com/ebike-vs-escooter-for-teens",
+            "url": "https://electricbikeacademy.com/ebike-vs-escooter-for-teens",
+            "views": 56,
+            "visitors": 38
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/faq.php",
+            "label": "electricbikeacademy.com/faq.php",
+            "url": "https://electricbikeacademy.com/faq.php",
+            "views": 52,
+            "visitors": 27
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/about.php",
+            "label": "electricbikeacademy.com/about.php",
+            "url": "https://electricbikeacademy.com/about.php",
+            "views": 36,
+            "visitors": 12
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/resources",
+            "label": "electricbikeacademy.com/resources",
+            "url": "https://electricbikeacademy.com/resources",
+            "views": 22,
+            "visitors": 10
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/partners/deilyk",
+            "label": "electricbikeacademy.com/partners/deilyk",
+            "url": "https://electricbikeacademy.com/partners/deilyk",
+            "views": 20,
+            "visitors": 15
+          }
+        ],
+        "sources": [
+          {
+            "source": "Direct / other",
+            "visitors": 1709,
+            "views": 2565
+          },
+          {
+            "source": "ChatGPT",
+            "visitors": 6,
+            "views": 8
+          },
+          {
+            "source": "ig",
+            "visitors": 4,
+            "views": 4
+          },
+          {
+            "source": "Google",
+            "visitors": 3,
+            "views": 3
+          }
+        ],
         "byHour": [],
         "byDay": [
           {
-            "day": "2026-10-03",
-            "sessions": 0,
-            "views": 0
-          },
-          {
             "day": "2026-10-04",
-            "sessions": 0,
-            "views": 0
+            "sessions": 17,
+            "views": 18
           },
           {
             "day": "2026-10-05",
-            "sessions": 0,
-            "views": 0
+            "sessions": 29,
+            "views": 69
           },
           {
             "day": "2026-10-06",
-            "sessions": 0,
-            "views": 0
+            "sessions": 15,
+            "views": 24
           },
           {
             "day": "2026-10-07",
-            "sessions": 0,
-            "views": 0
+            "sessions": 6,
+            "views": 8
           },
           {
             "day": "2026-10-08",
-            "sessions": 0,
-            "views": 0
+            "sessions": 16,
+            "views": 28
           },
           {
             "day": "2026-10-09",
-            "sessions": 0,
-            "views": 0
+            "sessions": 8,
+            "views": 21
           },
           {
             "day": "2026-10-10",
-            "sessions": 0,
-            "views": 0
+            "sessions": 6,
+            "views": 10
           },
           {
             "day": "2026-10-11",
-            "sessions": 0,
-            "views": 0
+            "sessions": 15,
+            "views": 22
           },
           {
             "day": "2026-10-12",
-            "sessions": 0,
-            "views": 0
+            "sessions": 10,
+            "views": 15
           },
           {
             "day": "2026-10-13",
-            "sessions": 0,
-            "views": 0
+            "sessions": 14,
+            "views": 19
           },
           {
             "day": "2026-10-14",
-            "sessions": 0,
-            "views": 0
+            "sessions": 8,
+            "views": 19
           },
           {
             "day": "2026-10-15",
-            "sessions": 0,
-            "views": 0
+            "sessions": 10,
+            "views": 32
           },
           {
             "day": "2026-10-16",
-            "sessions": 0,
-            "views": 0
+            "sessions": 9,
+            "views": 12
           },
           {
             "day": "2026-10-17",
-            "sessions": 0,
-            "views": 0
+            "sessions": 11,
+            "views": 14
           },
           {
             "day": "2026-10-18",
-            "sessions": 0,
-            "views": 0
+            "sessions": 9,
+            "views": 10
           },
           {
             "day": "2026-10-19",
-            "sessions": 0,
-            "views": 0
+            "sessions": 7,
+            "views": 8
           },
           {
             "day": "2026-10-20",
-            "sessions": 0,
-            "views": 0
+            "sessions": 28,
+            "views": 45
           },
           {
             "day": "2026-10-21",
-            "sessions": 0,
-            "views": 0
+            "sessions": 17,
+            "views": 23
           },
           {
             "day": "2026-10-22",
-            "sessions": 0,
-            "views": 0
+            "sessions": 19,
+            "views": 34
           },
           {
             "day": "2026-10-23",
-            "sessions": 0,
-            "views": 0
+            "sessions": 17,
+            "views": 22
           },
           {
             "day": "2026-10-24",
-            "sessions": 0,
-            "views": 0
+            "sessions": 16,
+            "views": 33
           },
           {
             "day": "2026-10-25",
-            "sessions": 0,
-            "views": 0
+            "sessions": 8,
+            "views": 23
           },
           {
             "day": "2026-10-26",
-            "sessions": 0,
-            "views": 0
+            "sessions": 17,
+            "views": 23
           },
           {
             "day": "2026-10-27",
-            "sessions": 0,
-            "views": 0
+            "sessions": 19,
+            "views": 36
           },
           {
             "day": "2026-10-28",
-            "sessions": 0,
-            "views": 0
+            "sessions": 21,
+            "views": 28
           },
           {
             "day": "2026-10-29",
-            "sessions": 0,
-            "views": 0
+            "sessions": 11,
+            "views": 16
           },
           {
             "day": "2026-10-30",
-            "sessions": 0,
-            "views": 0
+            "sessions": 11,
+            "views": 11
           },
           {
             "day": "2026-10-31",
-            "sessions": 0,
-            "views": 0
+            "sessions": 15,
+            "views": 16
           },
           {
             "day": "2026-11-01",
-            "sessions": 0,
-            "views": 0
+            "sessions": 10,
+            "views": 13
           },
           {
             "day": "2026-11-02",
-            "sessions": 0,
-            "views": 0
+            "sessions": 20,
+            "views": 28
           },
           {
             "day": "2026-11-03",
-            "sessions": 0,
-            "views": 0
+            "sessions": 29,
+            "views": 53
           },
           {
             "day": "2026-11-04",
-            "sessions": 0,
-            "views": 0
+            "sessions": 14,
+            "views": 17
           },
           {
             "day": "2026-11-05",
-            "sessions": 0,
-            "views": 0
+            "sessions": 6,
+            "views": 10
           },
           {
             "day": "2026-11-06",
-            "sessions": 0,
-            "views": 0
+            "sessions": 12,
+            "views": 23
           },
           {
             "day": "2026-11-07",
-            "sessions": 0,
-            "views": 0
+            "sessions": 6,
+            "views": 6
           },
           {
             "day": "2026-11-08",
-            "sessions": 0,
-            "views": 0
+            "sessions": 8,
+            "views": 33
           },
           {
             "day": "2026-11-09",
-            "sessions": 0,
-            "views": 0
+            "sessions": 18,
+            "views": 30
           },
           {
             "day": "2026-11-10",
-            "sessions": 0,
-            "views": 0
+            "sessions": 12,
+            "views": 15
           },
           {
             "day": "2026-11-11",
-            "sessions": 0,
-            "views": 0
+            "sessions": 13,
+            "views": 16
           },
           {
             "day": "2026-11-12",
-            "sessions": 0,
-            "views": 0
+            "sessions": 24,
+            "views": 31
           },
           {
             "day": "2026-11-13",
-            "sessions": 0,
-            "views": 0
+            "sessions": 10,
+            "views": 14
           },
           {
             "day": "2026-11-14",
-            "sessions": 0,
-            "views": 0
+            "sessions": 6,
+            "views": 6
           },
           {
             "day": "2026-11-15",
-            "sessions": 0,
-            "views": 0
+            "sessions": 12,
+            "views": 20
           },
           {
             "day": "2026-11-16",
-            "sessions": 0,
-            "views": 0
+            "sessions": 26,
+            "views": 39
           },
           {
             "day": "2026-11-17",
-            "sessions": 0,
-            "views": 0
+            "sessions": 18,
+            "views": 28
           },
           {
             "day": "2026-11-18",
-            "sessions": 0,
-            "views": 0
+            "sessions": 22,
+            "views": 30
           },
           {
             "day": "2026-11-19",
-            "sessions": 0,
-            "views": 0
+            "sessions": 39,
+            "views": 83
           },
           {
             "day": "2026-11-20",
-            "sessions": 0,
-            "views": 0
+            "sessions": 27,
+            "views": 34
           },
           {
             "day": "2026-11-21",
-            "sessions": 0,
-            "views": 0
+            "sessions": 33,
+            "views": 59
           },
           {
             "day": "2026-11-22",
-            "sessions": 0,
-            "views": 0
+            "sessions": 8,
+            "views": 11
           },
           {
             "day": "2026-11-23",
-            "sessions": 0,
-            "views": 0
+            "sessions": 13,
+            "views": 16
           },
           {
             "day": "2026-11-24",
-            "sessions": 0,
-            "views": 0
+            "sessions": 14,
+            "views": 18
           },
           {
             "day": "2026-11-25",
-            "sessions": 0,
-            "views": 0
+            "sessions": 13,
+            "views": 23
           },
           {
             "day": "2026-11-26",
-            "sessions": 0,
-            "views": 0
+            "sessions": 22,
+            "views": 29
           },
           {
             "day": "2026-11-27",
-            "sessions": 0,
-            "views": 0
+            "sessions": 27,
+            "views": 36
           },
           {
             "day": "2026-11-28",
-            "sessions": 0,
-            "views": 0
+            "sessions": 8,
+            "views": 8
           },
           {
             "day": "2026-11-29",
-            "sessions": 0,
-            "views": 0
+            "sessions": 21,
+            "views": 24
           },
           {
             "day": "2026-11-30",
-            "sessions": 0,
-            "views": 0
+            "sessions": 29,
+            "views": 32
           },
           {
             "day": "2026-12-01",
-            "sessions": 0,
-            "views": 0
+            "sessions": 32,
+            "views": 43
           },
           {
             "day": "2026-12-02",
-            "sessions": 0,
-            "views": 0
+            "sessions": 22,
+            "views": 23
           },
           {
             "day": "2026-12-03",
-            "sessions": 0,
-            "views": 0
+            "sessions": 27,
+            "views": 45
           },
           {
             "day": "2026-12-04",
-            "sessions": 0,
-            "views": 0
+            "sessions": 27,
+            "views": 33
           },
           {
             "day": "2026-12-05",
-            "sessions": 0,
-            "views": 0
+            "sessions": 23,
+            "views": 23
           },
           {
             "day": "2026-12-06",
-            "sessions": 0,
-            "views": 0
+            "sessions": 19,
+            "views": 22
           },
           {
             "day": "2026-12-07",
-            "sessions": 0,
-            "views": 0
+            "sessions": 25,
+            "views": 32
           },
           {
             "day": "2026-12-08",
-            "sessions": 0,
-            "views": 0
+            "sessions": 42,
+            "views": 62
           },
           {
             "day": "2026-12-09",
-            "sessions": 0,
-            "views": 0
+            "sessions": 44,
+            "views": 67
           },
           {
             "day": "2026-12-10",
-            "sessions": 0,
-            "views": 0
+            "sessions": 58,
+            "views": 76
           },
           {
             "day": "2026-12-11",
-            "sessions": 0,
-            "views": 0
+            "sessions": 39,
+            "views": 46
           },
           {
             "day": "2026-12-12",
-            "sessions": 0,
-            "views": 0
+            "sessions": 38,
+            "views": 63
           },
           {
             "day": "2026-12-13",
-            "sessions": 0,
-            "views": 0
+            "sessions": 26,
+            "views": 37
           },
           {
             "day": "2026-12-14",
-            "sessions": 0,
-            "views": 0
+            "sessions": 28,
+            "views": 43
           },
           {
             "day": "2026-12-15",
-            "sessions": 0,
-            "views": 0
+            "sessions": 22,
+            "views": 25
           },
           {
             "day": "2026-12-16",
-            "sessions": 0,
-            "views": 0
+            "sessions": 27,
+            "views": 38
           },
           {
             "day": "2026-12-17",
-            "sessions": 0,
-            "views": 0
+            "sessions": 35,
+            "views": 45
           },
           {
             "day": "2026-12-18",
-            "sessions": 0,
-            "views": 0
+            "sessions": 17,
+            "views": 23
           },
           {
             "day": "2026-12-19",
-            "sessions": 0,
-            "views": 0
+            "sessions": 9,
+            "views": 9
           },
           {
             "day": "2026-12-20",
-            "sessions": 0,
-            "views": 0
+            "sessions": 13,
+            "views": 14
           },
           {
             "day": "2026-12-21",
-            "sessions": 0,
-            "views": 0
+            "sessions": 15,
+            "views": 21
           },
           {
             "day": "2026-12-22",
-            "sessions": 0,
-            "views": 0
+            "sessions": 15,
+            "views": 16
           },
           {
             "day": "2026-12-23",
-            "sessions": 0,
-            "views": 0
+            "sessions": 13,
+            "views": 17
           },
           {
             "day": "2026-12-24",
-            "sessions": 0,
-            "views": 0
+            "sessions": 10,
+            "views": 13
           },
           {
             "day": "2026-12-25",
-            "sessions": 0,
-            "views": 0
+            "sessions": 21,
+            "views": 37
           },
           {
             "day": "2026-12-26",
-            "sessions": 0,
-            "views": 0
+            "sessions": 21,
+            "views": 24
           },
           {
             "day": "2026-12-27",
-            "sessions": 0,
-            "views": 0
+            "sessions": 19,
+            "views": 29
           },
           {
             "day": "2026-12-28",
-            "sessions": 0,
-            "views": 0
+            "sessions": 19,
+            "views": 41
           },
           {
             "day": "2026-12-29",
-            "sessions": 0,
-            "views": 0
+            "sessions": 40,
+            "views": 74
           },
           {
             "day": "2026-12-30",
-            "sessions": 0,
-            "views": 0
+            "sessions": 20,
+            "views": 27
           },
           {
             "day": "2026-12-31",
-            "sessions": 0,
-            "views": 0
+            "sessions": 17,
+            "views": 21
           },
           {
             "day": "2027-01-01",
+            "sessions": 10,
+            "views": 16
+          },
+          {
+            "day": "2027-01-02",
             "sessions": 0,
             "views": 0
           }
         ],
-        "humans": 0
+        "humans": 1722
       },
       "google": {
-        "visitors": 1602,
-        "pageviews": 2567,
-        "purchases": 32,
+        "visitors": 1590,
+        "pageviews": 2449,
+        "purchases": 31,
         "adSpend": 2.72,
         "adClicks": 1,
         "topPages": [
@@ -2568,80 +3428,72 @@
             "path": "/",
             "label": "electricbikeacademy.com/",
             "url": "https://electricbikeacademy.com/",
-            "views": 772,
-            "visitors": 503
+            "views": 730,
+            "visitors": 491
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/california-e-bike-laws",
             "label": "electricbikeacademy.com/california-e-bike-laws",
             "url": "https://electricbikeacademy.com/california-e-bike-laws",
-            "views": 352,
-            "visitors": 257
+            "views": 325,
+            "visitors": 255
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/login.php",
             "label": "electricbikeacademy.com/login.php",
             "url": "https://electricbikeacademy.com/login.php",
-            "views": 260,
-            "visitors": 65
+            "views": 252,
+            "visitors": 62
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/schools.php",
             "label": "electricbikeacademy.com/schools.php",
             "url": "https://electricbikeacademy.com/schools.php",
-            "views": 209,
-            "visitors": 137
+            "views": 187,
+            "visitors": 134
           },
           {
             "host": "nationaldrivertraining.com",
             "path": "/ElectricBikeAcademy/signup",
             "label": "nationaldrivertraining.com/ElectricBikeAcademy/signup",
             "url": "https://nationaldrivertraining.com/ElectricBikeAcademy/signup",
-            "views": 176,
-            "visitors": 98
+            "views": 170,
+            "visitors": 96
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/electric-scooter-laws-california",
             "label": "electricbikeacademy.com/electric-scooter-laws-california",
             "url": "https://electricbikeacademy.com/electric-scooter-laws-california",
-            "views": 133,
-            "visitors": 117
+            "views": 134,
+            "visitors": 118
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/resources/e-bike-laws-by-state-2026-2027",
             "label": "electricbikeacademy.com/resources/e-bike-laws-by-state-2026-2027",
             "url": "https://electricbikeacademy.com/resources/e-bike-laws-by-state-2026-2027",
-            "views": 114,
-            "visitors": 92
+            "views": 116,
+            "visitors": 94
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/contact.php",
             "label": "electricbikeacademy.com/contact.php",
             "url": "https://electricbikeacademy.com/contact.php",
-            "views": 86,
-            "visitors": 51
+            "views": 80,
+            "visitors": 49
           },
           {
             "host": "electricbikeacademy.com",
             "path": "/courses.php",
             "label": "electricbikeacademy.com/courses.php",
             "url": "https://electricbikeacademy.com/courses.php",
-            "views": 57,
-            "visitors": 44
-          },
-          {
-            "host": "electricbikeacademy.com",
-            "path": "/faq.php",
-            "label": "electricbikeacademy.com/faq.php",
-            "url": "https://electricbikeacademy.com/faq.php",
-            "views": 53,
-            "visitors": 44
+            "views": 59,
+            "visitors": 46
           },
           {
             "host": "electricbikeacademy.com",
@@ -2650,6 +3502,14 @@
             "url": "https://electricbikeacademy.com/best-ebike-for-kids",
             "views": 52,
             "visitors": 44
+          },
+          {
+            "host": "electricbikeacademy.com",
+            "path": "/faq.php",
+            "label": "electricbikeacademy.com/faq.php",
+            "url": "https://electricbikeacademy.com/faq.php",
+            "views": 51,
+            "visitors": 42
           },
           {
             "host": "electricbikeacademy.com",
@@ -2672,33 +3532,33 @@
             "path": "/about.php",
             "label": "electricbikeacademy.com/about.php",
             "url": "https://electricbikeacademy.com/about.php",
-            "views": 44,
-            "visitors": 30
+            "views": 38,
+            "visitors": 28
           },
           {
             "host": "nationaldrivertraining.com",
             "path": "/ElectricBikeAcademy/purchase",
             "label": "nationaldrivertraining.com/ElectricBikeAcademy/purchase",
             "url": "https://nationaldrivertraining.com/ElectricBikeAcademy/purchase",
-            "views": 32,
-            "visitors": 31
+            "views": 31,
+            "visitors": 30
           }
         ],
         "sources": [
           {
             "source": "Google",
-            "visitors": 636,
-            "views": 902
+            "visitors": 642,
+            "views": 901
           },
           {
             "source": "Direct / other",
-            "visitors": 626,
-            "views": 929
+            "visitors": 617,
+            "views": 887
           },
           {
             "source": "Bing",
-            "visitors": 58,
-            "views": 79
+            "visitors": 60,
+            "views": 80
           },
           {
             "source": "rbusd.org",
@@ -2707,8 +3567,8 @@
           },
           {
             "source": "Facebook",
-            "visitors": 32,
-            "views": 34
+            "visitors": 26,
+            "views": 28
           },
           {
             "source": "eba-git-cursor-homepage-hero-headline-88ab-nm-c283.vercel.app",
@@ -2749,28 +3609,28 @@
         "channels": [
           {
             "channel": "Organic Search",
-            "visitors": 716,
+            "visitors": 723,
             "views": 1042
           },
           {
             "channel": "Direct",
-            "visitors": 621,
-            "views": 914
+            "visitors": 612,
+            "views": 872
           },
           {
             "channel": "Referral",
-            "visitors": 172,
-            "views": 462
-          },
-          {
-            "channel": "Organic Social",
-            "visitors": 32,
-            "views": 35
+            "visitors": 169,
+            "views": 393
           },
           {
             "channel": "AI Assistant",
             "visitors": 27,
             "views": 65
+          },
+          {
+            "channel": "Organic Social",
+            "visitors": 25,
+            "views": 28
           },
           {
             "channel": "Organic Video",
@@ -2796,19 +3656,10 @@
         "mix": {
           "organic": 769,
           "paid": 8,
-          "other": 825
+          "other": 813
         },
         "byHour": [],
         "byDay": [
-          {
-            "day": "2026-10-03",
-            "sessions": 26,
-            "users": 21,
-            "views": 133,
-            "purchases": 1,
-            "spend": 0,
-            "adClicks": 0
-          },
           {
             "day": "2026-10-04",
             "sessions": 16,
@@ -3609,13 +4460,22 @@
             "purchases": 0,
             "spend": 0,
             "adClicks": 0
+          },
+          {
+            "day": "2027-01-01",
+            "sessions": 14,
+            "users": 12,
+            "views": 15,
+            "purchases": 0,
+            "spend": 0,
+            "adClicks": 0
           }
         ],
         "queries": [
           {
             "query": "electric bike academy",
-            "clicks": 23,
-            "impressions": 302,
+            "clicks": 22,
+            "impressions": 296,
             "position": 2.5
           },
           {
@@ -3669,7 +4529,7 @@
           {
             "query": "e bike academy",
             "clicks": 2,
-            "impressions": 353,
+            "impressions": 349,
             "position": 4.6
           },
           {
@@ -3690,13 +4550,13 @@
             "page": "electricbikeacademy.com/california-e-bike-laws",
             "url": "https://electricbikeacademy.com/california-e-bike-laws",
             "clicks": 183,
-            "impressions": 25328
+            "impressions": 25324
           },
           {
             "page": "electricbikeacademy.com/",
             "url": "https://electricbikeacademy.com/",
-            "clicks": 100,
-            "impressions": 5120
+            "clicks": 99,
+            "impressions": 5057
           },
           {
             "page": "electricbikeacademy.com/electric-scooter-laws-california",
@@ -3720,7 +4580,7 @@
             "page": "electricbikeacademy.com/schools.php",
             "url": "https://electricbikeacademy.com/schools.php",
             "clicks": 31,
-            "impressions": 744
+            "impressions": 743
           },
           {
             "page": "electricbikeacademy.com/best-ebike-for-kids",
@@ -3738,7 +4598,7 @@
             "page": "electricbikeacademy.com/courses.php",
             "url": "https://electricbikeacademy.com/courses.php",
             "clicks": 11,
-            "impressions": 640
+            "impressions": 637
           },
           {
             "page": "electricbikeacademy.com/guides/ebike-safety-course.php",
@@ -3760,377 +4620,592 @@
           }
         ]
       },
-      "llmSources": [],
+      "llmSources": [
+        {
+          "source": "OpenAI search",
+          "visitors": 483,
+          "views": 483
+        },
+        {
+          "source": "PerplexityBot",
+          "visitors": 347,
+          "views": 347
+        },
+        {
+          "source": "DuckAssist",
+          "visitors": 257,
+          "views": 257
+        },
+        {
+          "source": "Bytespider",
+          "visitors": 254,
+          "views": 254
+        },
+        {
+          "source": "Applebot",
+          "visitors": 211,
+          "views": 211
+        },
+        {
+          "source": "Amazonbot",
+          "visitors": 201,
+          "views": 201
+        },
+        {
+          "source": "ChatGPT (reading as a user)",
+          "visitors": 194,
+          "views": 194
+        },
+        {
+          "source": "ClaudeBot",
+          "visitors": 190,
+          "views": 190
+        },
+        {
+          "source": "GPTBot",
+          "visitors": 138,
+          "views": 138
+        },
+        {
+          "source": "Meta AI",
+          "visitors": 91,
+          "views": 91
+        },
+        {
+          "source": "Claude (user)",
+          "visitors": 82,
+          "views": 82
+        },
+        {
+          "source": "Common Crawl",
+          "visitors": 60,
+          "views": 60
+        },
+        {
+          "source": "Google AI",
+          "visitors": 57,
+          "views": 57
+        },
+        {
+          "source": "You.com",
+          "visitors": 51,
+          "views": 51
+        },
+        {
+          "source": "Grok",
+          "visitors": 42,
+          "views": 42
+        },
+        {
+          "source": "Claude search",
+          "visitors": 31,
+          "views": 31
+        },
+        {
+          "source": "OpenAI ads",
+          "visitors": 31,
+          "views": 31
+        },
+        {
+          "source": "Perplexity (user)",
+          "visitors": 26,
+          "views": 26
+        },
+        {
+          "source": "Cohere",
+          "visitors": 18,
+          "views": 18
+        },
+        {
+          "source": "Mistral",
+          "visitors": 5,
+          "views": 5
+        }
+      ],
       "ai": {
-        "in_window": 0,
-        "total": 0,
-        "first_day": null,
-        "byAgent": [],
-        "bySection": [],
+        "in_window": 2769,
+        "total": 3373,
+        "first_day": "2026-09-05",
+        "byAgent": [
+          {
+            "agent": "OpenAI search",
+            "hits": 483
+          },
+          {
+            "agent": "PerplexityBot",
+            "hits": 347
+          },
+          {
+            "agent": "DuckAssist",
+            "hits": 257
+          },
+          {
+            "agent": "Bytespider",
+            "hits": 254
+          },
+          {
+            "agent": "Applebot",
+            "hits": 211
+          },
+          {
+            "agent": "Amazonbot",
+            "hits": 201
+          },
+          {
+            "agent": "ChatGPT (reading as a user)",
+            "hits": 194
+          },
+          {
+            "agent": "ClaudeBot",
+            "hits": 190
+          },
+          {
+            "agent": "GPTBot",
+            "hits": 138
+          },
+          {
+            "agent": "Meta AI",
+            "hits": 91
+          },
+          {
+            "agent": "Claude (user)",
+            "hits": 82
+          },
+          {
+            "agent": "Common Crawl",
+            "hits": 60
+          },
+          {
+            "agent": "Google AI",
+            "hits": 57
+          },
+          {
+            "agent": "You.com",
+            "hits": 51
+          },
+          {
+            "agent": "Grok",
+            "hits": 42
+          },
+          {
+            "agent": "Claude search",
+            "hits": 31
+          },
+          {
+            "agent": "OpenAI ads",
+            "hits": 31
+          },
+          {
+            "agent": "Perplexity (user)",
+            "hits": 26
+          },
+          {
+            "agent": "Cohere",
+            "hits": 18
+          },
+          {
+            "agent": "Mistral",
+            "hits": 5
+          }
+        ],
+        "bySection": [
+          {
+            "section": "Sitemap + robots",
+            "hits": 1188
+          },
+          {
+            "section": "Other",
+            "hits": 1172
+          },
+          {
+            "section": "Homepage",
+            "hits": 230
+          },
+          {
+            "section": "Courses",
+            "hits": 69
+          },
+          {
+            "section": "FAQ",
+            "hits": 43
+          },
+          {
+            "section": "About",
+            "hits": 30
+          },
+          {
+            "section": "Contact",
+            "hits": 21
+          },
+          {
+            "section": "Login",
+            "hits": 16
+          }
+        ],
         "byHour": [],
         "byDay": [
           {
-            "day": "2026-10-03",
-            "hits": 0
-          },
-          {
             "day": "2026-10-04",
-            "hits": 0
+            "hits": 19
           },
           {
             "day": "2026-10-05",
-            "hits": 0
+            "hits": 24
           },
           {
             "day": "2026-10-06",
-            "hits": 0
+            "hits": 29
           },
           {
             "day": "2026-10-07",
-            "hits": 0
+            "hits": 37
           },
           {
             "day": "2026-10-08",
-            "hits": 0
+            "hits": 87
           },
           {
             "day": "2026-10-09",
-            "hits": 0
+            "hits": 23
           },
           {
             "day": "2026-10-10",
-            "hits": 0
+            "hits": 57
           },
           {
             "day": "2026-10-11",
-            "hits": 0
+            "hits": 13
           },
           {
             "day": "2026-10-12",
-            "hits": 0
+            "hits": 56
           },
           {
             "day": "2026-10-13",
-            "hits": 0
+            "hits": 21
           },
           {
             "day": "2026-10-14",
-            "hits": 0
+            "hits": 33
           },
           {
             "day": "2026-10-15",
-            "hits": 0
+            "hits": 15
           },
           {
             "day": "2026-10-16",
-            "hits": 0
+            "hits": 51
           },
           {
             "day": "2026-10-17",
-            "hits": 0
+            "hits": 13
           },
           {
             "day": "2026-10-18",
-            "hits": 0
+            "hits": 84
           },
           {
             "day": "2026-10-19",
-            "hits": 0
+            "hits": 24
           },
           {
             "day": "2026-10-20",
-            "hits": 0
+            "hits": 24
           },
           {
             "day": "2026-10-21",
-            "hits": 0
+            "hits": 16
           },
           {
             "day": "2026-10-22",
-            "hits": 0
+            "hits": 52
           },
           {
             "day": "2026-10-23",
-            "hits": 0
+            "hits": 43
           },
           {
             "day": "2026-10-24",
-            "hits": 0
+            "hits": 52
           },
           {
             "day": "2026-10-25",
-            "hits": 0
+            "hits": 40
           },
           {
             "day": "2026-10-26",
-            "hits": 0
+            "hits": 57
           },
           {
             "day": "2026-10-27",
-            "hits": 0
+            "hits": 49
           },
           {
             "day": "2026-10-28",
-            "hits": 0
+            "hits": 30
           },
           {
             "day": "2026-10-29",
-            "hits": 0
+            "hits": 24
           },
           {
             "day": "2026-10-30",
-            "hits": 0
+            "hits": 17
           },
           {
             "day": "2026-10-31",
-            "hits": 0
+            "hits": 20
           },
           {
             "day": "2026-11-01",
-            "hits": 0
+            "hits": 52
           },
           {
             "day": "2026-11-02",
-            "hits": 0
+            "hits": 22
           },
           {
             "day": "2026-11-03",
-            "hits": 0
+            "hits": 37
           },
           {
             "day": "2026-11-04",
-            "hits": 0
+            "hits": 19
           },
           {
             "day": "2026-11-05",
-            "hits": 0
+            "hits": 22
           },
           {
             "day": "2026-11-06",
-            "hits": 0
+            "hits": 14
           },
           {
             "day": "2026-11-07",
-            "hits": 0
+            "hits": 18
           },
           {
             "day": "2026-11-08",
-            "hits": 0
+            "hits": 13
           },
           {
             "day": "2026-11-09",
-            "hits": 0
+            "hits": 24
           },
           {
             "day": "2026-11-10",
-            "hits": 0
+            "hits": 16
           },
           {
             "day": "2026-11-11",
-            "hits": 0
+            "hits": 23
           },
           {
             "day": "2026-11-12",
-            "hits": 0
+            "hits": 77
           },
           {
             "day": "2026-11-13",
-            "hits": 0
+            "hits": 12
           },
           {
             "day": "2026-11-14",
-            "hits": 0
+            "hits": 23
           },
           {
             "day": "2026-11-15",
-            "hits": 0
+            "hits": 59
           },
           {
             "day": "2026-11-16",
-            "hits": 0
+            "hits": 17
           },
           {
             "day": "2026-11-17",
-            "hits": 0
+            "hits": 54
           },
           {
             "day": "2026-11-18",
-            "hits": 0
+            "hits": 24
           },
           {
             "day": "2026-11-19",
-            "hits": 0
+            "hits": 19
           },
           {
             "day": "2026-11-20",
-            "hits": 0
+            "hits": 24
           },
           {
             "day": "2026-11-21",
-            "hits": 0
+            "hits": 31
           },
           {
             "day": "2026-11-22",
-            "hits": 0
+            "hits": 27
           },
           {
             "day": "2026-11-23",
-            "hits": 0
+            "hits": 21
           },
           {
             "day": "2026-11-24",
-            "hits": 0
+            "hits": 30
           },
           {
             "day": "2026-11-25",
-            "hits": 0
+            "hits": 58
           },
           {
             "day": "2026-11-26",
-            "hits": 0
+            "hits": 26
           },
           {
             "day": "2026-11-27",
-            "hits": 0
+            "hits": 33
           },
           {
             "day": "2026-11-28",
-            "hits": 0
+            "hits": 32
           },
           {
             "day": "2026-11-29",
-            "hits": 0
+            "hits": 27
           },
           {
             "day": "2026-11-30",
-            "hits": 0
+            "hits": 32
           },
           {
             "day": "2026-12-01",
-            "hits": 0
+            "hits": 17
           },
           {
             "day": "2026-12-02",
-            "hits": 0
+            "hits": 42
           },
           {
             "day": "2026-12-03",
-            "hits": 0
+            "hits": 34
           },
           {
             "day": "2026-12-04",
-            "hits": 0
+            "hits": 32
           },
           {
             "day": "2026-12-05",
-            "hits": 0
+            "hits": 17
           },
           {
             "day": "2026-12-06",
-            "hits": 0
+            "hits": 24
           },
           {
             "day": "2026-12-07",
-            "hits": 0
+            "hits": 42
           },
           {
             "day": "2026-12-08",
-            "hits": 0
+            "hits": 25
           },
           {
             "day": "2026-12-09",
-            "hits": 0
+            "hits": 33
           },
           {
             "day": "2026-12-10",
-            "hits": 0
+            "hits": 31
           },
           {
             "day": "2026-12-11",
-            "hits": 0
+            "hits": 33
           },
           {
             "day": "2026-12-12",
-            "hits": 0
+            "hits": 31
           },
           {
             "day": "2026-12-13",
-            "hits": 0
+            "hits": 25
           },
           {
             "day": "2026-12-14",
-            "hits": 0
+            "hits": 27
           },
           {
             "day": "2026-12-15",
-            "hits": 0
+            "hits": 25
           },
           {
             "day": "2026-12-16",
-            "hits": 0
+            "hits": 35
           },
           {
             "day": "2026-12-17",
-            "hits": 0
+            "hits": 23
           },
           {
             "day": "2026-12-18",
-            "hits": 0
+            "hits": 19
           },
           {
             "day": "2026-12-19",
-            "hits": 0
+            "hits": 41
           },
           {
             "day": "2026-12-20",
-            "hits": 0
+            "hits": 17
           },
           {
             "day": "2026-12-21",
-            "hits": 0
+            "hits": 23
           },
           {
             "day": "2026-12-22",
-            "hits": 0
+            "hits": 20
           },
           {
             "day": "2026-12-23",
-            "hits": 0
+            "hits": 34
           },
           {
             "day": "2026-12-24",
-            "hits": 0
+            "hits": 22
           },
           {
             "day": "2026-12-25",
-            "hits": 0
+            "hits": 34
           },
           {
             "day": "2026-12-26",
-            "hits": 0
+            "hits": 24
           },
           {
             "day": "2026-12-27",
-            "hits": 0
+            "hits": 11
           },
           {
             "day": "2026-12-28",
-            "hits": 0
+            "hits": 24
           },
           {
             "day": "2026-12-29",
-            "hits": 0
+            "hits": 16
           },
           {
             "day": "2026-12-30",
-            "hits": 0
+            "hits": 19
           },
           {
             "day": "2026-12-31",
-            "hits": 0
+            "hits": 30
           },
           {
             "day": "2027-01-01",
+            "hits": 36
+          },
+          {
+            "day": "2027-01-02",
             "hits": 0
           }
         ]
